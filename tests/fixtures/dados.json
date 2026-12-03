@@ -118,19 +118,362 @@
  },
  "projetos": [
   {
-   "id": "d8eb2dc2-91c2-4db7-a7e7-00f64e666b6a",
-   "slug": "qa-toolbar",
-   "titulo": "QA Toolbar Sandbox",
-   "papel": "Fundador: produto, extensão, landing, painel e backend",
-   "descricao_curta": "Extensão do Chrome publicada na Web Store que reúne o kit de produtividade do QA: ambientes, contas de teste, macros e preenchimento de formulários.",
-   "descricao_completa": "O QA Toolbar começou como um userscript do Tampermonkey que eu usava no dia a dia e virou um produto: uma extensão Chrome (Manifest V3) publicada na Chrome Web Store, com landing page, checkout e painel administrativo.\n\nA barra reconhece o ambiente em que o QA está (dev, homologação, produção) e organiza clientes, projetos, ambientes, contas de teste e macros. O kit de produtividade inclui contador de caracteres, multiclique, Input Lab, preenchimento com dados falsos (Faker Fill), gravador de macros (Macro Studio) e visualizador de teclas, cada recurso liberado conforme o plano.\n\nO backend em Supabase cuida de cobrança, licenças, vouchers e feature flags, com Edge Functions e políticas de acesso. Publicação automatizada via GitHub Actions e notas de versão em português, inglês e espanhol.",
+   "id": "31c768c9-53a5-4d0f-8af0-c0de1dcbe585",
+   "slug": "qallor",
+   "titulo": "QAllor",
+   "papel": "Produto próprio · Fundador e desenvolvedor",
+   "descricao_curta": "Gestão de testes no padrão ISTQB CTFL 4.0 que mede a temperatura da qualidade: planos, casos, execuções, defeitos, automação do CI e relatórios em PDF.",
+   "descricao_completa": "Criei o QAllor para resolver o que eu via em todo time: planilhas soltas, evidências perdidas e nenhuma visão clara de quando dá para liberar uma versão.\n\nEle organiza o processo de teste do ISTQB CTFL 4.0 numa jornada guiada (começar, fazer, automatizar e concluir), com planos, requisitos, riscos, casos, suítes, execuções e defeitos.\n\nA automação entra pelo CI: o resultado do Playwright é importado, cada caso passa a constar como automatizado e as falhas já chegam ligadas aos defeitos conhecidos. O índice °Q resume aprovação, defeitos críticos e cobertura num termômetro, e o dossiê e o relatório de conclusão saem prontos em PDF.\n\nFunciona em português, inglês e espanhol, com login seguro, verificação em duas etapas opcional e planos pagos pelo Stripe.\r\n\r\nComo a IA entrou: construí com o Claude Code como parceiro de desenvolvimento, com testes automatizados e revisão minha em cada mudança. Dentro do produto, uma função com Gemini ajuda a rascunhar casos e textos, sempre revisados pelo QA.",
    "categoria": "qa",
    "categorias": [
     "qa",
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-toolbar/capa.webp?v=mvq4zwxe",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/capa.webp?v=mwflmqfc",
+   "galeria": [
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-01-landing.webp?v=mwflmnxc",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 989,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-02-painel-de-qualidade.webp?v=mwflmo8q",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-03-execucao-importada-do-ci.webp?v=mwflmok4",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-04-defeito.webp?v=mwflmovh",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-05-resumo-de-qualidade.webp?v=mwflmp6k",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/desktop-06-relatorio-de-conclusao.webp?v=mwflmpgq",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/mobile-01-landing.webp?v=mwflmprx",
+     "dispositivo": "mobile"
+    }
+   ],
+   "tecnologias": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Supabase",
+    "Stripe",
+    "Playwright",
+    "Firebase Hosting",
+    "Claude Code"
+   ],
+   "funcionalidades": [
+    "Jornada guiada do processo de teste CTFL 4.0",
+    "Importação do resultado do CI (Playwright)",
+    "Índice de temperatura da qualidade (°Q)",
+    "Dossiê e relatório de conclusão em PDF",
+    "Métricas por pessoa do time de QA",
+    "Português, inglês e espanhol"
+   ],
+   "conquistas": [
+    "Projeto SauceDemo conduzido de ponta a ponta dentro do QAllor",
+    "No ar com planos pagos e teste grátis de 14 dias"
+   ],
+   "link_projeto": "https://qallor.web.app",
+   "link_github": null,
+   "documentos": [
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/plano-de-teste.pdf?v=mwgfwkc8",
+     "titulo": "Exemplo gerado: plano de teste"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/resumo-de-qualidade.pdf?v=mwgfwkc8",
+     "titulo": "Exemplo gerado: resumo de qualidade (dossiê)"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/relatorio-de-conclusao.pdf?v=mwgfwkc8",
+     "titulo": "Exemplo gerado: relatório de conclusão"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/QAllor-manual-de-marca.pdf?v=mwgfwkc8",
+     "titulo": "Manual de marca"
+    }
+   ],
+   "data_projeto": "2026-11-13",
+   "destaque": true,
+   "bloqueado": false,
+   "professional_history_id": null,
+   "ordem": -2,
+   "i18n": {
+    "en": {
+     "papel": "Own product · Founder and developer",
+     "titulo": "QAllor",
+     "conquistas": [
+      "SauceDemo project run end to end inside QAllor",
+      "Live with paid plans and a 14-day free trial"
+     ],
+     "documentos": [
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/plano-de-teste.pdf?v=mwgfwkc8",
+       "titulo": "Generated example: test plan"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/resumo-de-qualidade.pdf?v=mwgfwkc8",
+       "titulo": "Generated example: quality summary (dossier)"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/relatorio-de-conclusao.pdf?v=mwgfwkc8",
+       "titulo": "Generated example: completion report"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/QAllor-manual-de-marca.pdf?v=mwgfwkc8",
+       "titulo": "Brand guidelines"
+      }
+     ],
+     "descricao_curta": "ISTQB CTFL 4.0 test management that measures the temperature of quality: plans, cases, runs, defects, CI automation and PDF reports.",
+     "funcionalidades": [
+      "Guided CTFL 4.0 test process journey",
+      "CI result import (Playwright)",
+      "Quality temperature index (°Q)",
+      "Dossier and completion report as PDF",
+      "Metrics per QA team member",
+      "Portuguese, English and Spanish"
+     ],
+     "descricao_completa": "I built QAllor to fix what I saw in every team: scattered spreadsheets, lost evidence and no clear view of when a release is safe.\n\nIt organizes the ISTQB CTFL 4.0 test process into a guided journey (start, do, automate and close), with plans, requirements, risks, cases, suites, runs and defects.\n\nAutomation comes in through CI: the Playwright result is imported, each case is marked as automated and failures arrive already linked to known defects. The °Q index sums up pass rate, critical defects and coverage on a thermometer, and the dossier and completion report come out ready as PDFs.\n\nAvailable in Portuguese, English and Spanish, with secure sign-in, optional two-step verification and paid plans through Stripe.\r\n\r\nHow AI was used: I built it with Claude Code as a development partner, with automated tests and my own review on every change. Inside the product, a Gemini feature helps draft cases and texts, always reviewed by QA."
+    },
+    "es": {
+     "papel": "Producto propio · Fundador y desarrollador",
+     "titulo": "QAllor",
+     "conquistas": [
+      "Proyecto SauceDemo conducido de punta a punta dentro de QAllor",
+      "En línea con planes pagos y prueba gratis de 14 días"
+     ],
+     "documentos": [
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/plano-de-teste.pdf?v=mwgfwkc8",
+       "titulo": "Ejemplo generado: plan de pruebas"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/resumo-de-qualidade.pdf?v=mwgfwkc8",
+       "titulo": "Ejemplo generado: resumen de calidad (dosier)"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/relatorio-de-conclusao.pdf?v=mwgfwkc8",
+       "titulo": "Ejemplo generado: informe de cierre"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qallor/docs/QAllor-manual-de-marca.pdf?v=mwgfwkc8",
+       "titulo": "Manual de marca"
+      }
+     ],
+     "descricao_curta": "Gestión de pruebas con el estándar ISTQB CTFL 4.0 que mide la temperatura de la calidad: planes, casos, ejecuciones, defectos, automatización del CI e informes en PDF.",
+     "funcionalidades": [
+      "Recorrido guiado del proceso de pruebas CTFL 4.0",
+      "Importación del resultado del CI (Playwright)",
+      "Índice de temperatura de la calidad (°Q)",
+      "Dosier e informe de cierre en PDF",
+      "Métricas por persona del equipo de QA",
+      "Portugués, inglés y español"
+     ],
+     "descricao_completa": "Creé QAllor para resolver lo que veía en todo equipo: planillas sueltas, evidencias perdidas y ninguna visión clara de cuándo se puede liberar una versión.\n\nOrganiza el proceso de pruebas del ISTQB CTFL 4.0 en un recorrido guiado (empezar, hacer, automatizar y concluir), con planes, requisitos, riesgos, casos, suites, ejecuciones y defectos.\n\nLa automatización entra por el CI: el resultado de Playwright se importa, cada caso queda como automatizado y los fallos llegan ya vinculados a los defectos conocidos. El índice °Q resume aprobación, defectos críticos y cobertura en un termómetro, y el dosier y el informe de cierre salen listos en PDF.\n\nFunciona en portugués, inglés y español, con inicio de sesión seguro, verificación en dos pasos opcional y planes pagos con Stripe.\r\n\r\nCómo entró la IA: lo construí con Claude Code como compañero de desarrollo, con pruebas automatizadas y mi revisión en cada cambio. Dentro del producto, una función con Gemini ayuda a redactar casos y textos, siempre revisados por QA."
+    }
+   }
+  },
+  {
+   "id": "64302100-4b37-4624-9d60-91ff2c1fa635",
+   "slug": "qa-saucedemo",
+   "titulo": "SauceDemo: testes E2E documentados",
+   "papel": "Portfólio de testes · QA Engineer",
+   "descricao_curta": "Ciclo de teste completo da loja SauceDemo: plano, 47 casos, 10 defeitos reais, automação Playwright com CI e relatório de conclusão, tudo rastreado no QAllor.",
+   "descricao_completa": "Conduzi o ciclo de teste inteiro da loja de demonstração SauceDemo do jeito que faço em projeto real.\n\nEscrevi o plano e 47 casos de teste ligados a 5 requisitos e 4 riscos. Automatizei todos com Playwright e TypeScript, usando page objects e uma vigia que reprova o teste se o navegador tiver erro de JavaScript. A suíte roda no GitHub Actions a cada push e publica o relatório no GitHub Pages.\n\nA execução encontrou 10 defeitos, 4 deles novos em sessões exploratórias, como o checkout que aceita nome, sobrenome e CEP preenchidos só com espaços. Como o site tem bugs de propósito, eles ficam como falha esperada: a suíte continua verde e avisa se algum deles for corrigido.\n\nO resultado do CI é importado no QAllor, que fecha o projeto com o resumo de qualidade e o relatório de conclusão em PDF.\r\n\r\nComo a IA entrou: usei o Claude Code para acelerar a escrita dos testes e da documentação; os cenários, os defeitos e a revisão de cada teste são meus.",
+   "categoria": "qa",
+   "categorias": [
+    "qa",
+    "vibe"
+   ],
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/capa.webp?v=mwflmt5s",
+   "galeria": [
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-01-relatorio-playwright.webp?v=mwflmqul",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-02-plano-de-teste.webp?v=mwflmr4u",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-03-casos-de-teste.webp?v=mwflmrf2",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-04-execucao-do-ci-no-qallor.webp?v=mwflmrt0",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-05-defeitos.webp?v=mwflms38",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/desktop-06-resumo-de-qualidade.webp?v=mwflmsd3",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/mobile-01-relatorio-playwright.webp?v=mwflmslw",
+     "dispositivo": "mobile"
+    }
+   ],
+   "tecnologias": [
+    "Playwright",
+    "TypeScript",
+    "GitHub Actions",
+    "GitHub Pages",
+    "QAllor",
+    "ISTQB CTFL",
+    "Claude Code"
+   ],
+   "funcionalidades": [
+    "Plano de teste e 47 casos rastreados a requisitos",
+    "47 testes automatizados com page objects",
+    "CI no GitHub Actions com relatório público",
+    "10 defeitos documentados com passos e evidência",
+    "Resumo de qualidade e relatório de conclusão em PDF"
+   ],
+   "conquistas": [
+    "100% dos casos automatizados e executados no CI",
+    "4 defeitos novos encontrados em testes exploratórios"
+   ],
+   "link_projeto": "https://matteusbonotto.github.io/qa-saucedemo/",
+   "link_github": "https://github.com/matteusbonotto/qa-saucedemo",
+   "documentos": [
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/plano-de-teste.pdf?v=mwgfwg9e",
+     "titulo": "Plano de teste"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/resumo-de-qualidade.pdf?v=mwgfwg9e",
+     "titulo": "Resumo de qualidade (dossiê)"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/relatorio-de-conclusao.pdf?v=mwgfwg9e",
+     "titulo": "Relatório de conclusão"
+    }
+   ],
+   "data_projeto": "2026-11-13",
+   "destaque": true,
+   "bloqueado": false,
+   "professional_history_id": null,
+   "ordem": -1,
+   "i18n": {
+    "en": {
+     "papel": "Testing portfolio · QA Engineer",
+     "titulo": "SauceDemo: documented E2E testing",
+     "conquistas": [
+      "100% of cases automated and run in CI",
+      "4 new defects found in exploratory testing"
+     ],
+     "documentos": [
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/plano-de-teste.pdf?v=mwgfwg9e",
+       "titulo": "Test plan"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/resumo-de-qualidade.pdf?v=mwgfwg9e",
+       "titulo": "Quality summary (dossier)"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/relatorio-de-conclusao.pdf?v=mwgfwg9e",
+       "titulo": "Completion report"
+      }
+     ],
+     "descricao_curta": "Full test cycle for the SauceDemo store: plan, 47 cases, 10 real defects, Playwright automation with CI and a completion report, all tracked in QAllor.",
+     "funcionalidades": [
+      "Test plan and 47 cases traced to requirements",
+      "47 automated tests with page objects",
+      "CI on GitHub Actions with a public report",
+      "10 defects documented with steps and evidence",
+      "Quality summary and completion report as PDF"
+     ],
+     "descricao_completa": "I ran the whole test cycle for the SauceDemo demo store the way I do on real projects.\n\nI wrote the plan and 47 test cases linked to 5 requirements and 4 risks. I automated all of them with Playwright and TypeScript, using page objects and a guard that fails the test on any browser JavaScript error. The suite runs on GitHub Actions on every push and publishes the report to GitHub Pages.\n\nThe run found 10 defects, 4 of them new from exploratory sessions, such as the checkout accepting first name, last name and zip code filled with spaces only. Since the site has bugs on purpose, they are kept as expected failures: the suite stays green and warns if any of them gets fixed.\n\nThe CI result is imported into QAllor, which closes the project with the quality summary and the completion report as PDFs.\r\n\r\nHow AI was used: I used Claude Code to speed up writing tests and docs; the scenarios, the defects and the review of every test are mine."
+    },
+    "es": {
+     "papel": "Portafolio de pruebas · QA Engineer",
+     "titulo": "SauceDemo: pruebas E2E documentadas",
+     "conquistas": [
+      "100% de los casos automatizados y ejecutados en el CI",
+      "4 defectos nuevos encontrados en pruebas exploratorias"
+     ],
+     "documentos": [
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/plano-de-teste.pdf?v=mwgfwg9e",
+       "titulo": "Plan de pruebas"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/resumo-de-qualidade.pdf?v=mwgfwg9e",
+       "titulo": "Resumen de calidad (dosier)"
+      },
+      {
+       "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-saucedemo/docs/relatorio-de-conclusao.pdf?v=mwgfwg9e",
+       "titulo": "Informe de cierre"
+      }
+     ],
+     "descricao_curta": "Ciclo de pruebas completo de la tienda SauceDemo: plan, 47 casos, 10 defectos reales, automatización con Playwright y CI e informe de cierre, todo rastreado en QAllor.",
+     "funcionalidades": [
+      "Plan de pruebas y 47 casos rastreados a requisitos",
+      "47 pruebas automatizadas con page objects",
+      "CI en GitHub Actions con informe público",
+      "10 defectos documentados con pasos y evidencia",
+      "Resumen de calidad e informe de cierre en PDF"
+     ],
+     "descricao_completa": "Conduje todo el ciclo de pruebas de la tienda de demostración SauceDemo como lo hago en un proyecto real.\n\nEscribí el plan y 47 casos de prueba vinculados a 5 requisitos y 4 riesgos. Los automaticé todos con Playwright y TypeScript, con page objects y un vigilante que reprueba la prueba si el navegador tiene un error de JavaScript. La suite corre en GitHub Actions en cada push y publica el informe en GitHub Pages.\n\nLa ejecución encontró 10 defectos, 4 de ellos nuevos en sesiones exploratorias, como el checkout que acepta nombre, apellido y código postal llenos solo con espacios. Como el sitio tiene errores a propósito, quedan como fallo esperado: la suite sigue verde y avisa si alguno se corrige.\n\nEl resultado del CI se importa en QAllor, que cierra el proyecto con el resumen de calidad y el informe de cierre en PDF.\r\n\r\nCómo entró la IA: usé Claude Code para acelerar la escritura de pruebas y documentación; los escenarios, los defectos y la revisión de cada prueba son míos."
+    }
+   }
+  },
+  {
+   "id": "d8eb2dc2-91c2-4db7-a7e7-00f64e666b6a",
+   "slug": "qa-toolbar",
+   "titulo": "QA Toolbar Sandbox",
+   "papel": "Fundador: produto, extensão, landing, painel e backend",
+   "descricao_curta": "Extensão do Chrome publicada na Web Store que reúne o kit de produtividade do QA: ambientes, contas de teste, macros e preenchimento de formulários.",
+   "descricao_completa": "O QA Toolbar começou como um userscript do Tampermonkey que eu usava no dia a dia e virou um produto: uma extensão Chrome (Manifest V3) publicada na Chrome Web Store, com landing page, checkout e painel administrativo.\n\nA barra reconhece o ambiente em que o QA está (dev, homologação, produção) e organiza clientes, projetos, ambientes, contas de teste e macros. O kit de produtividade inclui contador de caracteres, multiclique, Input Lab, preenchimento com dados falsos (Faker Fill), gravador de macros (Macro Studio) e visualizador de teclas, cada recurso liberado conforme o plano.\n\nO backend em Supabase cuida de cobrança, licenças, vouchers e feature flags, com Edge Functions e políticas de acesso. Publicação automatizada via GitHub Actions e notas de versão em português, inglês e espanhol.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "categoria": "qa",
+   "categorias": [
+    "qa",
+    "dev",
+    "vibe"
+   ],
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-toolbar/capa.webp?v=mwf5pcmr",
    "galeria": [
     {
      "h": 789,
@@ -234,7 +577,8 @@
     "JavaScript",
     "Supabase",
     "Edge Functions",
-    "GitHub Actions"
+    "GitHub Actions",
+    "Claude Code"
    ],
    "funcionalidades": [
     "Toolbar sensível ao ambiente (dev, homologação, produção)",
@@ -251,6 +595,7 @@
    ],
    "link_projeto": "https://qatoolbarsandbox.web.app",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": true,
    "bloqueado": false,
@@ -274,7 +619,7 @@
       "Plans with features unlocked by subscription",
       "Founder dashboard with licenses, vouchers and MRR"
      ],
-     "descricao_completa": "QA Toolbar started as a Tampermonkey userscript I used every day and became a product: a Chrome extension (Manifest V3) published on the Chrome Web Store, with a landing page, checkout and admin panel.\n\nThe toolbar recognizes which environment the QA is in (dev, staging, production) and organizes clients, projects, environments, test accounts and macros. The productivity kit includes a character counter, multiclick, Input Lab, fake-data form filling (Faker Fill), a macro recorder (Macro Studio) and a key viewer, each feature unlocked per plan.\n\nThe Supabase backend handles billing, licenses, vouchers and feature flags with Edge Functions and access policies. Publishing is automated through GitHub Actions, with release notes in Portuguese, English and Spanish."
+     "descricao_completa": "QA Toolbar started as a Tampermonkey userscript I used every day and became a product: a Chrome extension (Manifest V3) published on the Chrome Web Store, with a landing page, checkout and admin panel.\n\nThe toolbar recognizes which environment the QA is in (dev, staging, production) and organizes clients, projects, environments, test accounts and macros. The productivity kit includes a character counter, multiclick, Input Lab, fake-data form filling (Faker Fill), a macro recorder (Macro Studio) and a key viewer, each feature unlocked per plan.\n\nThe Supabase backend handles billing, licenses, vouchers and feature flags with Edge Functions and access policies. Publishing is automated through GitHub Actions, with release notes in Portuguese, English and Spanish.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Fundador: producto, extensión, landing, panel y backend",
@@ -293,7 +638,7 @@
       "Planes con recursos habilitados por suscripción",
       "Panel del fundador con licencias, vouchers y MRR"
      ],
-     "descricao_completa": "QA Toolbar empezó como un userscript de Tampermonkey que yo usaba a diario y se convirtió en producto: una extensión de Chrome (Manifest V3) publicada en la Chrome Web Store, con landing page, checkout y panel administrativo.\n\nLa barra reconoce el ambiente en el que está el QA (dev, homologación, producción) y organiza clientes, proyectos, ambientes, cuentas de prueba y macros. El kit incluye contador de caracteres, multiclic, Input Lab, llenado con datos falsos (Faker Fill), grabador de macros (Macro Studio) y visor de teclas, cada recurso habilitado según el plan.\n\nEl backend en Supabase gestiona cobros, licencias, vouchers y feature flags con Edge Functions y políticas de acceso. La publicación está automatizada con GitHub Actions y las notas de versión están en portugués, inglés y español."
+     "descricao_completa": "QA Toolbar empezó como un userscript de Tampermonkey que yo usaba a diario y se convirtió en producto: una extensión de Chrome (Manifest V3) publicada en la Chrome Web Store, con landing page, checkout y panel administrativo.\n\nLa barra reconoce el ambiente en el que está el QA (dev, homologación, producción) y organiza clientes, proyectos, ambientes, cuentas de prueba y macros. El kit incluye contador de caracteres, multiclic, Input Lab, llenado con datos falsos (Faker Fill), grabador de macros (Macro Studio) y visor de teclas, cada recurso habilitado según el plan.\n\nEl backend en Supabase gestiona cobros, licencias, vouchers y feature flags con Edge Functions y políticas de acceso. La publicación está automatizada con GitHub Actions y las notas de versión están en portugués, inglés y español.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -303,14 +648,14 @@
    "titulo": "Stark Hub",
    "papel": "Idealização, produto e desenvolvimento",
    "descricao_curta": "Plataforma de governança, QA e produtividade construída sobre o fluxo real do Azure DevOps, será escalada para outros times do projeto.",
-   "descricao_completa": "Stark Hub é uma plataforma interna de governança, QA e produtividade da equipe, construída a partir do fluxo de trabalho real com Azure DevOps. A solução reúne em um só lugar informações que antes ficavam espalhadas entre o board do Azure, planilhas de horas e conversas no Slack, centralizando o acompanhamento de QA, itens do dia a dia, horas de trabalho e governança do time.\n\nO frontend em React é uma reconstrução componentizada do protótipo stark-hub-script, preservando login, autenticação e navegação lateral, com cada módulo pós-login isolado em componentes próprios.\n\nA plataforma conta com módulos como Quality Board, Meus Itens, Governança do Time, Colaboradores, Import Work Items e Configurações. O Quality Board oferece visão geral dos work items em fluxo de QA, com filtros, gráficos de status por ambiente e país, além de métricas por QA responsável. O módulo Meus Itens exibe cards pessoais para Devs ou cards atribuídos, QA responsável e itens testados para QAs, com resultados de teste integrados.\n\nA Governança do Time centraliza horas x meta, cards sem apontamento, distribuição por país e relatório executivo para gestão. O módulo de Colaboradores organiza identidade, avatar, papéis como Dev, QA e Gestão, além de aliases usados para cruzar dados do Azure com evidências de teste. O Import Work Items permite importar hierarquias de work items do Azure DevOps com pré-visualização antes da confirmação.\n\nOs níveis de acesso são separados por perfil. Devs acessam Meus Itens, Horas e Configurações pessoais. QAs acessam tudo do perfil Dev, além de Quality Board e modo QA de Meus Itens. Gestão possui acesso completo, incluindo Produto, Governança, Colaboradores, Import e Conexões globais.\n\nA segurança foi pensada para proteger dados sensíveis: o Azure DevOps é sempre acessado via backend por Edge Functions, sem PAT hardcoded ou exposto no bundle do frontend. Conexões pessoais de Devs e QAs ficam em localStorage, isoladas por usuário e navegador, enquanto configurações globais da Gestão ficam no Supabase protegidas por policy.\n\nProjeto desenvolvido por Matheus Bonotto, QA na mblabs.",
+   "descricao_completa": "Stark Hub é uma plataforma interna de governança, QA e produtividade da equipe, construída a partir do fluxo de trabalho real com Azure DevOps. A solução reúne em um só lugar informações que antes ficavam espalhadas entre o board do Azure, planilhas de horas e conversas no Slack, centralizando o acompanhamento de QA, itens do dia a dia, horas de trabalho e governança do time.\n\nO frontend em React é uma reconstrução componentizada do protótipo stark-hub-script, preservando login, autenticação e navegação lateral, com cada módulo pós-login isolado em componentes próprios.\n\nA plataforma conta com módulos como Quality Board, Meus Itens, Governança do Time, Colaboradores, Import Work Items e Configurações. O Quality Board oferece visão geral dos work items em fluxo de QA, com filtros, gráficos de status por ambiente e país, além de métricas por QA responsável. O módulo Meus Itens exibe cards pessoais para Devs ou cards atribuídos, QA responsável e itens testados para QAs, com resultados de teste integrados.\n\nA Governança do Time centraliza horas x meta, cards sem apontamento, distribuição por país e relatório executivo para gestão. O módulo de Colaboradores organiza identidade, avatar, papéis como Dev, QA e Gestão, além de aliases usados para cruzar dados do Azure com evidências de teste. O Import Work Items permite importar hierarquias de work items do Azure DevOps com pré-visualização antes da confirmação.\n\nOs níveis de acesso são separados por perfil. Devs acessam Meus Itens, Horas e Configurações pessoais. QAs acessam tudo do perfil Dev, além de Quality Board e modo QA de Meus Itens. Gestão possui acesso completo, incluindo Produto, Governança, Colaboradores, Import e Conexões globais.\n\nA segurança foi pensada para proteger dados sensíveis: o Azure DevOps é sempre acessado via backend por Edge Functions, sem PAT hardcoded ou exposto no bundle do frontend. Conexões pessoais de Devs e QAs ficam em localStorage, isoladas por usuário e navegador, enquanto configurações globais da Gestão ficam no Supabase protegidas por policy.\n\nProjeto desenvolvido por Matheus Bonotto, QA na mblabs.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "qa",
    "categorias": [
     "qa",
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/capa.webp?v=mwetkeg4",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/capa.webp?v=mwf5piwh",
    "galeria": [
     {
      "h": 1000,
@@ -423,6 +768,7 @@
    ],
    "link_projeto": "https://starkhub-mblabs.web.app/",
    "link_github": null,
+   "documentos": [],
    "data_projeto": "2026-07-01",
    "destaque": true,
    "bloqueado": false,
@@ -448,7 +794,7 @@
       "Azure DevOps work item hierarchy import with preview",
       "Personal and global settings for Azure DevOps, pipelines, Slack and goals"
      ],
-     "descricao_completa": "Stark Hub is an internal governance, QA and team productivity platform built from the real Azure DevOps workflow. It brings together information that used to be scattered across the Azure board, timesheets and Slack conversations, centralizing QA tracking, day-to-day work items, working hours and team governance.\n\nThe React frontend is a component-based rebuild of the stark-hub-script prototype, keeping login, authentication and side navigation, with each post-login module isolated in its own components.\n\nModules include Quality Board, My Items, Team Governance, Collaborators, Import Work Items and Settings. Quality Board gives an overview of work items in the QA flow, with filters, status charts by environment and country, and metrics per QA owner. My Items shows personal cards for developers, or assigned cards, QA owner and tested items for QAs, with integrated test results.\n\nTeam Governance centralizes hours vs. goal, cards without time entries, distribution by country and an executive report for management. Collaborators manages identity, avatar, roles (Dev, QA, Management) and the aliases used to match Azure data with test evidence. Import Work Items imports Azure DevOps work item hierarchies with a preview before confirmation.\n\nAccess levels are split by profile: developers see My Items, Hours and personal settings; QAs get everything developers have plus Quality Board and the QA mode of My Items; Management has full access, including Product, Governance, Collaborators, Import and global connections.\n\nSecurity was designed to protect sensitive data: Azure DevOps is always reached through the backend via Edge Functions, with no PAT hardcoded or exposed in the frontend bundle. Personal connections live in localStorage, isolated per user and browser, while Management's global settings live in Supabase protected by policies."
+     "descricao_completa": "Stark Hub is an internal governance, QA and team productivity platform built from the real Azure DevOps workflow. It brings together information that used to be scattered across the Azure board, timesheets and Slack conversations, centralizing QA tracking, day-to-day work items, working hours and team governance.\n\nThe React frontend is a component-based rebuild of the stark-hub-script prototype, keeping login, authentication and side navigation, with each post-login module isolated in its own components.\n\nModules include Quality Board, My Items, Team Governance, Collaborators, Import Work Items and Settings. Quality Board gives an overview of work items in the QA flow, with filters, status charts by environment and country, and metrics per QA owner. My Items shows personal cards for developers, or assigned cards, QA owner and tested items for QAs, with integrated test results.\n\nTeam Governance centralizes hours vs. goal, cards without time entries, distribution by country and an executive report for management. Collaborators manages identity, avatar, roles (Dev, QA, Management) and the aliases used to match Azure data with test evidence. Import Work Items imports Azure DevOps work item hierarchies with a preview before confirmation.\n\nAccess levels are split by profile: developers see My Items, Hours and personal settings; QAs get everything developers have plus Quality Board and the QA mode of My Items; Management has full access, including Product, Governance, Collaborators, Import and global connections.\n\nSecurity was designed to protect sensitive data: Azure DevOps is always reached through the backend via Edge Functions, with no PAT hardcoded or exposed in the frontend bundle. Personal connections live in localStorage, isolated per user and browser, while Management's global settings live in Supabase protected by policies.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Idea, producto y desarrollo",
@@ -469,7 +815,7 @@
       "Importación de jerarquías de work items de Azure DevOps con vista previa",
       "Configuración personal y global para Azure DevOps, pipelines, Slack y metas"
      ],
-     "descricao_completa": "Stark Hub es una plataforma interna de gobernanza, QA y productividad del equipo, construida a partir del flujo de trabajo real con Azure DevOps. Reúne en un solo lugar información que antes estaba dispersa entre el board de Azure, planillas de horas y conversaciones en Slack, centralizando el seguimiento de QA, los ítems del día a día, las horas de trabajo y la gobernanza del equipo.\n\nEl frontend en React es una reconstrucción por componentes del prototipo stark-hub-script, preservando login, autenticación y navegación lateral, con cada módulo posterior al login aislado en sus propios componentes.\n\nIncluye módulos como Quality Board, Mis Ítems, Gobernanza del Equipo, Colaboradores, Importar Work Items y Configuración. Quality Board ofrece una visión general de los work items en flujo de QA, con filtros, gráficos de estado por ambiente y país, y métricas por QA responsable. Mis Ítems muestra tarjetas personales para desarrolladores, o tarjetas asignadas, QA responsable e ítems probados para QAs, con resultados de prueba integrados.\n\nGobernanza del Equipo centraliza horas vs. meta, tarjetas sin registro de horas, distribución por país e informe ejecutivo para la gestión. Colaboradores organiza identidad, avatar, roles (Dev, QA y Gestión) y los alias usados para cruzar datos de Azure con evidencias de prueba. Importar Work Items permite importar jerarquías de Azure DevOps con vista previa antes de confirmar.\n\nLos niveles de acceso se separan por perfil: Devs acceden a Mis Ítems, Horas y configuración personal; QAs tienen todo lo de Dev más Quality Board y el modo QA de Mis Ítems; Gestión tiene acceso completo, incluyendo Producto, Gobernanza, Colaboradores, Importación y conexiones globales.\n\nLa seguridad se pensó para proteger datos sensibles: Azure DevOps siempre se accede desde el backend mediante Edge Functions, sin PAT hardcodeado ni expuesto en el bundle del frontend. Las conexiones personales quedan en localStorage, aisladas por usuario y navegador, y la configuración global de Gestión queda en Supabase protegida por policies."
+     "descricao_completa": "Stark Hub es una plataforma interna de gobernanza, QA y productividad del equipo, construida a partir del flujo de trabajo real con Azure DevOps. Reúne en un solo lugar información que antes estaba dispersa entre el board de Azure, planillas de horas y conversaciones en Slack, centralizando el seguimiento de QA, los ítems del día a día, las horas de trabajo y la gobernanza del equipo.\n\nEl frontend en React es una reconstrucción por componentes del prototipo stark-hub-script, preservando login, autenticación y navegación lateral, con cada módulo posterior al login aislado en sus propios componentes.\n\nIncluye módulos como Quality Board, Mis Ítems, Gobernanza del Equipo, Colaboradores, Importar Work Items y Configuración. Quality Board ofrece una visión general de los work items en flujo de QA, con filtros, gráficos de estado por ambiente y país, y métricas por QA responsable. Mis Ítems muestra tarjetas personales para desarrolladores, o tarjetas asignadas, QA responsable e ítems probados para QAs, con resultados de prueba integrados.\n\nGobernanza del Equipo centraliza horas vs. meta, tarjetas sin registro de horas, distribución por país e informe ejecutivo para la gestión. Colaboradores organiza identidad, avatar, roles (Dev, QA y Gestión) y los alias usados para cruzar datos de Azure con evidencias de prueba. Importar Work Items permite importar jerarquías de Azure DevOps con vista previa antes de confirmar.\n\nLos niveles de acceso se separan por perfil: Devs acceden a Mis Ítems, Horas y configuración personal; QAs tienen todo lo de Dev más Quality Board y el modo QA de Mis Ítems; Gestión tiene acceso completo, incluyendo Producto, Gobernanza, Colaboradores, Importación y conexiones globales.\n\nLa seguridad se pensó para proteger datos sensibles: Azure DevOps siempre se accede desde el backend mediante Edge Functions, sin PAT hardcodeado ni expuesto en el bundle del frontend. Las conexiones personales quedan en localStorage, aisladas por usuario y navegador, y la configuración global de Gestión queda en Supabase protegida por policies.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -479,13 +825,13 @@
    "titulo": "EvangeliGO",
    "papel": "Produto completo: design, desenvolvimento, QA e marketing",
    "descricao_curta": "Webapp PWA que transforma a construção de hábitos cristãos em uma experiência gamificada e motivadora.",
-   "descricao_completa": "EvangeliGO é uma aplicação web progressiva (PWA) para quem quer cultivar hábitos cristãos com mais constância. Combina acompanhamento da rotina espiritual com elementos de gamificação, sequências, metas e quizzes bíblicos, para tornar a jornada envolvente e fácil de manter no dia a dia.\n\nProduto em produção, com domínio próprio, deploy contínuo, indexação no Google e campanhas de aquisição.",
+   "descricao_completa": "EvangeliGO é uma aplicação web progressiva (PWA) para quem quer cultivar hábitos cristãos com mais constância. Combina acompanhamento da rotina espiritual com elementos de gamificação, sequências, metas e quizzes bíblicos, para tornar a jornada envolvente e fácil de manter no dia a dia.\n\nProduto em produção, com domínio próprio, deploy contínuo, indexação no Google e campanhas de aquisição.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/capa.webp?v=mvq7fgfv",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/capa.webp?v=mwf5pnv9",
    "galeria": [
     {
      "h": 789,
@@ -577,12 +923,14 @@
     "Supabase",
     "brevo",
     "google search console",
-    "Google Ads"
+    "Google Ads",
+    "Claude Code"
    ],
    "funcionalidades": [],
    "conquistas": [],
    "link_projeto": "https://evangeligo.com.br",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -593,13 +941,13 @@
      "papel": "End-to-end product: design, development, QA and marketing",
      "titulo": "EvangeliGO",
      "descricao_curta": "PWA that turns building Christian habits into a gamified, motivating experience.",
-     "descricao_completa": "EvangeliGO is a progressive web app (PWA) for people who want to build Christian habits more consistently. It combines spiritual routine tracking with gamification, streaks, goals and Bible quizzes, to make the journey engaging and easy to keep up every day.\n\nLive product with its own domain, continuous deployment, Google indexing and acquisition campaigns."
+     "descricao_completa": "EvangeliGO is a progressive web app (PWA) for people who want to build Christian habits more consistently. It combines spiritual routine tracking with gamification, streaks, goals and Bible quizzes, to make the journey engaging and easy to keep up every day.\n\nLive product with its own domain, continuous deployment, Google indexing and acquisition campaigns.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Producto completo: diseño, desarrollo, QA y marketing",
      "titulo": "EvangeliGO",
      "descricao_curta": "PWA que convierte la construcción de hábitos cristianos en una experiencia gamificada y motivadora.",
-     "descricao_completa": "EvangeliGO es una aplicación web progresiva (PWA) para quienes desean cultivar hábitos cristianos con más constancia. Combina el seguimiento de la rutina espiritual con elementos de gamificación, rachas, metas y quizzes bíblicos, para que el camino sea atractivo y fácil de mantener cada día.\n\nProducto en producción, con dominio propio, despliegue continuo, indexación en Google y campañas de adquisición."
+     "descricao_completa": "EvangeliGO es una aplicación web progresiva (PWA) para quienes desean cultivar hábitos cristianos con más constancia. Combina el seguimiento de la rutina espiritual con elementos de gamificación, rachas, metas y quizzes bíblicos, para que el camino sea atractivo y fácil de mantener cada día.\n\nProducto en producción, con dominio propio, despliegue continuo, indexación en Google y campañas de adquisición.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -609,13 +957,13 @@
    "titulo": "Condonotto",
    "papel": "Fundador: produto, desenvolvimento, QA e operação",
    "descricao_curta": "App para condomínios que roda no navegador: encomendas pela foto, visitas, avisos, enquetes e mapa do condomínio.",
-   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários condomínios. A portaria fotografa a etiqueta da encomenda e o app preenche nome e unidade; o morador recebe a notificação com a foto e assina na retirada. Visitantes se cadastram por um link, e síndico e administradora acompanham ocorrências, enquetes e documentos num só painel.\n\nÉ uma PWA (abre no navegador e fica na tela inicial, sem loja de aplicativos), em português, inglês e espanhol, com dados isolados por condomínio, verificação em duas etapas para a gestão, notificações por e-mail e push e assinatura mensal com período grátis.",
+   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários condomínios. A portaria fotografa a etiqueta da encomenda e o app preenche nome e unidade; o morador recebe a notificação com a foto e assina na retirada. Visitantes se cadastram por um link, e síndico e administradora acompanham ocorrências, enquetes e documentos num só painel.\n\nÉ uma PWA (abre no navegador e fica na tela inicial, sem loja de aplicativos), em português, inglês e espanhol, com dados isolados por condomínio, verificação em duas etapas para a gestão, notificações por e-mail e push e assinatura mensal com período grátis.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/capa.webp?v=mvq508ef",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/capa.webp?v=mwf5puq8",
    "galeria": [
     {
      "h": 799,
@@ -736,7 +1084,8 @@
     "Brevo",
     "Web Push",
     "Firebase Hosting",
-    "Playwright"
+    "Playwright",
+    "Claude Code"
    ],
    "funcionalidades": [
     "Encomendas registradas pela foto da etiqueta",
@@ -752,6 +1101,7 @@
    ],
    "link_projeto": "https://condonotto.web.app",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -774,7 +1124,7 @@
       "Each building's own brand and colors",
       "Documents with expiry alerts"
      ],
-     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a multi-building platform. The front desk photographs the parcel label and the app fills in the name and unit; residents get a notification with the photo and sign on pickup. Visitors register through a link, and managers follow incidents, polls and documents in a single dashboard.\n\nIt is a PWA (opens in the browser and lives on the home screen, no app store), in Portuguese, English and Spanish, with data isolated per building, two-step verification for managers, e-mail and push notifications and a monthly subscription with a free trial."
+     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a multi-building platform. The front desk photographs the parcel label and the app fills in the name and unit; residents get a notification with the photo and sign on pickup. Visitors register through a link, and managers follow incidents, polls and documents in a single dashboard.\n\nIt is a PWA (opens in the browser and lives on the home screen, no app store), in Portuguese, English and Spanish, with data isolated per building, two-step verification for managers, e-mail and push notifications and a monthly subscription with a free trial.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Fundador: producto, desarrollo, QA y operación",
@@ -792,7 +1142,7 @@
       "Marca y colores de cada condominio",
       "Documentos con aviso de vencimiento"
      ],
-     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios condominios. La portería fotografía la etiqueta del paquete y la app completa el nombre y la unidad; el residente recibe la notificación con la foto y firma al retirarlo. Las visitas se registran por un enlace, y el administrador sigue incidencias, encuestas y documentos en un solo panel.\n\nEs una PWA (se abre en el navegador y queda en la pantalla de inicio, sin tienda de apps), en portugués, inglés y español, con datos aislados por condominio, verificación en dos pasos para la gestión, notificaciones por e-mail y push y suscripción mensual con período gratis."
+     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios condominios. La portería fotografía la etiqueta del paquete y la app completa el nombre y la unidad; el residente recibe la notificación con la foto y firma al retirarlo. Las visitas se registran por un enlace, y el administrador sigue incidencias, encuestas y documentos en un solo panel.\n\nEs una PWA (se abre en el navegador y queda en la pantalla de inicio, sin tienda de apps), en portugués, inglés y español, con datos aislados por condominio, verificación en dos pasos para la gestión, notificaciones por e-mail y push y suscripción mensual con período gratis.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -807,7 +1157,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=mvq50kf6",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=mwf5pyv0",
    "galeria": [
     {
      "h": 789,
@@ -879,6 +1229,7 @@
    "conquistas": [],
    "link_projeto": "https://squidev.com.br",
    "link_github": "https://github.com/matteusbonotto/squidev",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -898,135 +1249,19 @@
    }
   },
   {
-   "id": "e935da77-5e6d-4884-bc23-21d085ad0700",
-   "slug": "zunido",
-   "titulo": "Zunido",
-   "papel": "Criador: produto, desenvolvimento, automação e conteúdo",
-   "descricao_curta": "Blog de assuntos do momento que se escreve, se revisa, se publica e se divulga sozinho, com custo zero de infraestrutura.",
-   "descricao_completa": "O Zunido acompanha o que está em alta no Brasil e transforma isso em matérias com fontes reais. Um pauteiro lê Google Trends e Google News, um redator com IA escreve na voz do blog, um editor com IA confere cada fato nas fontes e corta clichês, e um guardião com regras fixas barra matérias curtas ou sem fonte.\n\nSão três matérias por dia e newsletter a cada dois dias, tudo agendado no GitHub Actions. Não há banco de dados: as matérias são arquivos Markdown no Git e as capas são geradas por código no build. O leitor tem tema claro e escuro, ajuste do tamanho do texto, interface em português, inglês e espanhol, Libras e narração com controle de velocidade.",
-   "categoria": "dev",
-   "categorias": [
-    "dev",
-    "vibe"
-   ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/zunido/capa.webp?v=mvr4mrro",
-   "galeria": [
-    {
-     "h": 900,
-     "w": 1440,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-1.webp?v=mvqzz351",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 900,
-     "w": 1440,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-2.webp?v=mvqzz4bo",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 900,
-     "w": 1440,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-3.webp?v=mvqzz5ic",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 1328,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-1.webp?v=mvqzzcmd",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 1328,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-2.webp?v=mvqzze79",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 1328,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-3.webp?v=mvqzzfmg",
-     "dispositivo": "mobile"
-    }
-   ],
-   "tecnologias": [
-    "Astro",
-    "JavaScript",
-    "Gemini",
-    "GitHub Actions",
-    "Cloudflare Pages",
-    "Brevo",
-    "VLibras",
-    "SEO"
-   ],
-   "funcionalidades": [
-    "Pauta automática com Google Trends e Google News",
-    "Redação e revisão de fatos com IA",
-    "Guardião que barra matéria sem fonte real",
-    "Publicação agendada três vezes por dia",
-    "Newsletter com dupla confirmação",
-    "Narração, Libras e ajuste de texto"
-   ],
-   "conquistas": [
-    "No ar, publicando sozinho todos os dias",
-    "Custo zero de infraestrutura"
-   ],
-   "link_projeto": "https://zunido.pages.dev",
-   "link_github": null,
-   "data_projeto": null,
-   "destaque": false,
-   "bloqueado": false,
-   "professional_history_id": null,
-   "ordem": 5,
-   "i18n": {
-    "en": {
-     "papel": "Creator: product, development, automation and content",
-     "conquistas": [
-      "Live, publishing on its own every day",
-      "Zero infrastructure cost"
-     ],
-     "descricao_curta": "Trending-news blog that writes, reviews, publishes and promotes itself, with zero infrastructure cost.",
-     "funcionalidades": [
-      "Automatic story planning from Google Trends and Google News",
-      "AI writing and fact review",
-      "Guard that blocks articles without real sources",
-      "Scheduled publishing three times a day",
-      "Double opt-in newsletter",
-      "Narration, sign language and text size controls"
-     ],
-     "descricao_completa": "Zunido follows what is trending in Brazil and turns it into articles backed by real sources. A planner reads Google Trends and Google News, an AI writer drafts in the blog's voice, an AI editor checks every fact against the sources and cuts clichés, and a rule-based guard blocks articles that are too short or lack sources.\n\nIt publishes three articles a day and a newsletter every two days, all scheduled on GitHub Actions. There is no database: articles are Markdown files in Git and covers are generated by code at build time. Readers get light and dark themes, text size controls, a Portuguese, English and Spanish interface, Brazilian Sign Language and narration with speed control."
-    },
-    "es": {
-     "papel": "Creador: producto, desarrollo, automatización y contenido",
-     "conquistas": [
-      "En línea, publicando solo todos los días",
-      "Costo cero de infraestructura"
-     ],
-     "descricao_curta": "Blog de temas del momento que se escribe, se revisa, se publica y se difunde solo, con costo cero de infraestructura.",
-     "funcionalidades": [
-      "Pauta automática con Google Trends y Google News",
-      "Redacción y revisión de datos con IA",
-      "Guardián que bloquea artículos sin fuentes reales",
-      "Publicación programada tres veces al día",
-      "Boletín con doble confirmación",
-      "Narración, lengua de señas y ajuste de texto"
-     ],
-     "descricao_completa": "Zunido sigue lo que es tendencia en Brasil y lo convierte en artículos con fuentes reales. Un pautero lee Google Trends y Google News, un redactor con IA escribe con la voz del blog, un editor con IA verifica cada dato en las fuentes y quita clichés, y un guardián con reglas fijas bloquea artículos cortos o sin fuentes.\n\nPublica tres artículos al día y un boletín cada dos días, todo programado en GitHub Actions. No hay base de datos: los artículos son archivos Markdown en Git y las portadas se generan por código en el build. El lector tiene tema claro y oscuro, ajuste del tamaño del texto, interfaz en portugués, inglés y español, lengua de señas brasileña y narración con control de velocidad."
-    }
-   }
-  },
-  {
    "id": "079d3358-ecdb-43b4-a891-ce233198599b",
    "slug": "simulador-ctfl",
    "titulo": "Simulador CTFL (ISTQB)",
    "papel": "Ferramenta aberta para a comunidade de QA",
    "descricao_curta": "Simulado do exame ISTQB CTFL 4.0 com cronômetro, questões por nível cognitivo, gabarito comentado e histórico de tentativas.",
-   "descricao_completa": "Aplicação web criada para auxiliar na preparação para a certificação ISTQB CTFL v4.0, simulando o exame real com temporizador, questões categorizadas por nível cognitivo e controle de desempenho, ajudando candidatos a treinar de forma prática e objetiva.",
+   "descricao_completa": "Aplicação web criada para auxiliar na preparação para a certificação ISTQB CTFL v4.0, simulando o exame real com temporizador, questões categorizadas por nível cognitivo e controle de desempenho, ajudando candidatos a treinar de forma prática e objetiva.\r\n\r\nComo a IA entrou: desenvolvido com apoio de IA, com revisão e testes meus.",
    "categoria": "qa",
    "categorias": [
     "qa",
-    "dev"
+    "dev",
+    "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/capa.webp?v=mvq50fml",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/capa.webp?v=mwf5q7on",
    "galeria": [
     {
      "h": 789,
@@ -1098,6 +1333,7 @@
    "conquistas": [],
    "link_projeto": "https://matteusbonotto.github.io/qa-simulador-ctfl/",
    "link_github": "https://github.com/matteusbonotto/simulador-ctfl",
+   "documentos": [],
    "data_projeto": null,
    "destaque": true,
    "bloqueado": false,
@@ -1108,13 +1344,131 @@
      "papel": "Open tool for the QA community",
      "titulo": "CTFL Exam Simulator (ISTQB)",
      "descricao_curta": "ISTQB CTFL 4.0 mock exam with a timer, questions by cognitive level, answer key and attempt history.",
-     "descricao_completa": "Web app to help candidates prepare for the ISTQB CTFL v4.0 certification, simulating the real exam with a timer, questions categorized by cognitive level and performance tracking for practical, focused training."
+     "descricao_completa": "Web app to help candidates prepare for the ISTQB CTFL v4.0 certification, simulating the real exam with a timer, questions categorized by cognitive level and performance tracking for practical, focused training.\r\n\r\nHow AI was used: built with AI support, with my own review and tests."
     },
     "es": {
      "papel": "Herramienta abierta para la comunidad QA",
      "titulo": "Simulador CTFL (ISTQB)",
      "descricao_curta": "Simulacro del examen ISTQB CTFL 4.0 con cronómetro, preguntas por nivel cognitivo, respuestas comentadas e historial de intentos.",
-     "descricao_completa": "Aplicación web para ayudar a preparar la certificación ISTQB CTFL v4.0, simulando el examen real con temporizador, preguntas categorizadas por nivel cognitivo y control de desempeño para entrenar de forma práctica y objetiva."
+     "descricao_completa": "Aplicación web para ayudar a preparar la certificación ISTQB CTFL v4.0, simulando el examen real con temporizador, preguntas categorizadas por nivel cognitivo y control de desempeño para entrenar de forma práctica y objetiva.\r\n\r\nCómo entró la IA: desarrollado con apoyo de IA, con mi revisión y mis pruebas."
+    }
+   }
+  },
+  {
+   "id": "e935da77-5e6d-4884-bc23-21d085ad0700",
+   "slug": "zunido",
+   "titulo": "Zunido",
+   "papel": "Criador: produto, desenvolvimento, automação e conteúdo",
+   "descricao_curta": "Blog de assuntos do momento que se escreve, se revisa, se publica e se divulga sozinho, com custo zero de infraestrutura.",
+   "descricao_completa": "O Zunido acompanha o que está em alta no Brasil e transforma isso em matérias com fontes reais. Um pauteiro lê Google Trends e Google News, um redator com IA escreve na voz do blog, um editor com IA confere cada fato nas fontes e corta clichês, e um guardião com regras fixas barra matérias curtas ou sem fonte.\n\nSão três matérias por dia e newsletter a cada dois dias, tudo agendado no GitHub Actions. Não há banco de dados: as matérias são arquivos Markdown no Git e as capas são geradas por código no build. O leitor tem tema claro e escuro, ajuste do tamanho do texto, interface em português, inglês e espanhol, Libras e narração com controle de velocidade.",
+   "categoria": "dev",
+   "categorias": [
+    "dev",
+    "vibe"
+   ],
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/zunido/capa.webp?v=mwf5q3ly",
+   "galeria": [
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-1.webp?v=mvqzz351",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-2.webp?v=mvqzz4bo",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 900,
+     "w": 1440,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/desktop-3.webp?v=mvqzz5ic",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1328,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-1.webp?v=mvqzzcmd",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1328,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-2.webp?v=mvqzze79",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1328,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/galerias/zunido/mobile-3.webp?v=mvqzzfmg",
+     "dispositivo": "mobile"
+    }
+   ],
+   "tecnologias": [
+    "Astro",
+    "JavaScript",
+    "Gemini",
+    "GitHub Actions",
+    "Cloudflare Pages",
+    "Brevo",
+    "VLibras",
+    "SEO"
+   ],
+   "funcionalidades": [
+    "Pauta automática com Google Trends e Google News",
+    "Redação e revisão de fatos com IA",
+    "Guardião que barra matéria sem fonte real",
+    "Publicação agendada três vezes por dia",
+    "Newsletter com dupla confirmação",
+    "Narração, Libras e ajuste de texto"
+   ],
+   "conquistas": [
+    "No ar, publicando sozinho todos os dias",
+    "Custo zero de infraestrutura"
+   ],
+   "link_projeto": "https://zunido.pages.dev",
+   "link_github": null,
+   "documentos": [],
+   "data_projeto": null,
+   "destaque": false,
+   "bloqueado": false,
+   "professional_history_id": null,
+   "ordem": 5,
+   "i18n": {
+    "en": {
+     "papel": "Creator: product, development, automation and content",
+     "conquistas": [
+      "Live, publishing on its own every day",
+      "Zero infrastructure cost"
+     ],
+     "descricao_curta": "Trending-news blog that writes, reviews, publishes and promotes itself, with zero infrastructure cost.",
+     "funcionalidades": [
+      "Automatic story planning from Google Trends and Google News",
+      "AI writing and fact review",
+      "Guard that blocks articles without real sources",
+      "Scheduled publishing three times a day",
+      "Double opt-in newsletter",
+      "Narration, sign language and text size controls"
+     ],
+     "descricao_completa": "Zunido follows what is trending in Brazil and turns it into articles backed by real sources. A planner reads Google Trends and Google News, an AI writer drafts in the blog's voice, an AI editor checks every fact against the sources and cuts clichés, and a rule-based guard blocks articles that are too short or lack sources.\n\nIt publishes three articles a day and a newsletter every two days, all scheduled on GitHub Actions. There is no database: articles are Markdown files in Git and covers are generated by code at build time. Readers get light and dark themes, text size controls, a Portuguese, English and Spanish interface, Brazilian Sign Language and narration with speed control."
+    },
+    "es": {
+     "papel": "Creador: producto, desarrollo, automatización y contenido",
+     "conquistas": [
+      "En línea, publicando solo todos los días",
+      "Costo cero de infraestructura"
+     ],
+     "descricao_curta": "Blog de temas del momento que se escribe, se revisa, se publica y se difunde solo, con costo cero de infraestructura.",
+     "funcionalidades": [
+      "Pauta automática con Google Trends y Google News",
+      "Redacción y revisión de datos con IA",
+      "Guardián que bloquea artículos sin fuentes reales",
+      "Publicación programada tres veces al día",
+      "Boletín con doble confirmación",
+      "Narración, lengua de señas y ajuste de texto"
+     ],
+     "descricao_completa": "Zunido sigue lo que es tendencia en Brasil y lo convierte en artículos con fuentes reales. Un pautero lee Google Trends y Google News, un redactor con IA escribe con la voz del blog, un editor con IA verifica cada dato en las fuentes y quita clichés, y un guardián con reglas fijas bloquea artículos cortos o sin fuentes.\n\nPublica tres artículos al día y un boletín cada dos días, todo programado en GitHub Actions. No hay base de datos: los artículos son archivos Markdown en Git y las portadas se generan por código en el build. El lector tiene tema claro y oscuro, ajuste del tamaño del texto, interfaz en portugués, inglés y español, lengua de señas brasileña y narración con control de velocidad."
     }
    }
   },
@@ -1130,7 +1484,7 @@
     "qa",
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/mb-copiloto-jira/capa.webp?v=mvq503j2",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/mb-copiloto-jira/capa.webp?v=mwf5q9k9",
    "galeria": [
     {
      "h": 757,
@@ -1161,6 +1515,7 @@
    "conquistas": null,
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/mb-copiloro-para-jira",
+   "documentos": [],
    "data_projeto": "2026-05-29",
    "destaque": false,
    "bloqueado": false,
@@ -1211,13 +1566,14 @@
    "titulo": "QA CNK Issue Generator",
    "papel": "Padrão de abertura de bugs do time Cinemark (MB Labs)",
    "descricao_curta": "Formulário que padroniza bugs e incidentes do projeto Cinemark: ambiente, passos, evidências e regra de negócio no mesmo formato para QA, PO e devs.",
-   "descricao_completa": "Aplicação web criada para padronizar a abertura de bugs, incidentes e demandas de QA no projeto Cinemark, utilizado no contexto da MB Labs. O projeto ajuda a organizar as informações necessárias para criação de issues, mantendo um padrão claro de descrição, ambiente, evidências, regras de negócio, passos de reprodução e dados técnicos. A solução foi pensada para facilitar a comunicação entre QA, PM, PO e equipe técnica, reduzindo retrabalho e melhorando a análise dos problemas reportados.",
+   "descricao_completa": "Aplicação web criada para padronizar a abertura de bugs, incidentes e demandas de QA no projeto Cinemark, utilizado no contexto da MB Labs. O projeto ajuda a organizar as informações necessárias para criação de issues, mantendo um padrão claro de descrição, ambiente, evidências, regras de negócio, passos de reprodução e dados técnicos. A solução foi pensada para facilitar a comunicação entre QA, PM, PO e equipe técnica, reduzindo retrabalho e melhorando a análise dos problemas reportados.\r\n\r\nComo a IA entrou: desenvolvido com apoio de IA, com revisão e testes meus.",
    "categoria": "qa",
    "categorias": [
     "qa",
-    "dev"
+    "dev",
+    "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-cnk-issue-generator/capa.webp?v=mvq50cf9",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/qa-cnk-issue-generator/capa.webp?v=mwf5qdsu",
    "galeria": [
     {
      "h": 799,
@@ -1301,6 +1657,7 @@
    "conquistas": null,
    "link_projeto": "https://matteusbonotto.github.io/qa-cnk-issue-generator/",
    "link_github": "https://github.com/matteusbonotto/qa-cnk-issue-generator",
+   "documentos": [],
    "data_projeto": "2025-07-11",
    "destaque": false,
    "bloqueado": false,
@@ -1311,13 +1668,13 @@
      "papel": "Bug-reporting standard for the Cinemark team (MB Labs)",
      "titulo": "QA CNK Issue Generator",
      "descricao_curta": "Form that standardizes bugs and incidents for the Cinemark project: environment, steps, evidence and business rule in one format for QA, PO and devs.",
-     "descricao_completa": "Web app built to standardize how bugs, incidents and QA requests are opened in the Cinemark project, used at MB Labs. It organizes everything an issue needs, description, environment, evidence, business rules, reproduction steps and technical data, following a clear pattern. It makes communication between QA, PM, PO and engineers easier, reducing rework and improving problem analysis."
+     "descricao_completa": "Web app built to standardize how bugs, incidents and QA requests are opened in the Cinemark project, used at MB Labs. It organizes everything an issue needs, description, environment, evidence, business rules, reproduction steps and technical data, following a clear pattern. It makes communication between QA, PM, PO and engineers easier, reducing rework and improving problem analysis.\r\n\r\nHow AI was used: built with AI support, with my own review and tests."
     },
     "es": {
      "papel": "Estándar de apertura de bugs del equipo Cinemark (MB Labs)",
      "titulo": "QA CNK Issue Generator",
      "descricao_curta": "Formulario que estandariza bugs e incidentes del proyecto Cinemark: entorno, pasos, evidencias y regla de negocio en un mismo formato para QA, PO y devs.",
-     "descricao_completa": "Aplicación web creada para estandarizar la apertura de bugs, incidentes y demandas de QA en el proyecto Cinemark, utilizada en MB Labs. Organiza todo lo que una issue necesita, descripción, ambiente, evidencias, reglas de negocio, pasos de reproducción y datos técnicos, siguiendo un patrón claro. Facilita la comunicación entre QA, PM, PO y el equipo técnico, reduciendo retrabajo y mejorando el análisis de los problemas."
+     "descricao_completa": "Aplicación web creada para estandarizar la apertura de bugs, incidentes y demandas de QA en el proyecto Cinemark, utilizada en MB Labs. Organiza todo lo que una issue necesita, descripción, ambiente, evidencias, reglas de negocio, pasos de reproducción y datos técnicos, siguiendo un patrón claro. Facilita la comunicación entre QA, PM, PO y el equipo técnico, reduciendo retrabajo y mejorando el análisis de los problemas.\r\n\r\nCómo entró la IA: desarrollado con apoyo de IA, con mi revisión y mis pruebas."
     }
    }
   },
@@ -1344,6 +1701,7 @@
    "conquistas": null,
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/playwright-automation",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1373,7 +1731,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/instrutora-jaqueline/capa.webp?v=mvq50od5",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/instrutora-jaqueline/capa.webp?v=mwf5qjaa",
    "galeria": [
     {
      "h": 789,
@@ -1446,6 +1804,7 @@
    "conquistas": null,
    "link_projeto": "https://matteusbonotto.github.io/dev-lp-pwa-jaqueline-instrutora/",
    "link_github": "https://github.com/matteusbonotto/jaqueline-instrutora-pwa",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1475,7 +1834,7 @@
    "categorias": [
     "qa"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/kabum-challenge/capa.webp?v=mvq50pay",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/kabum-challenge/capa.webp?v=mwf5qks8",
    "galeria": [
     {
      "h": 456,
@@ -1493,6 +1852,7 @@
    "conquistas": null,
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/kabum-challenge",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1522,7 +1882,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/ipvida/capa.webp?v=mvq50tnb",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/ipvida/capa.webp?v=mwf5qpbx",
    "galeria": [
     {
      "h": 789,
@@ -1594,6 +1954,7 @@
    "conquistas": null,
    "link_projeto": "https://igrejapresbiterianavida.github.io/portal/",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1618,12 +1979,13 @@
    "titulo": "Achadubom",
    "papel": null,
    "descricao_curta": "Vitrine de achadinhos com busca, filtros por categoria e produtos em alta, pensada para quem compra pelo celular.",
-   "descricao_completa": "Plataforma web desenvolvida com foco em divulgação e organização de informações, aplicando conceitos de desenvolvimento front-end, estruturação de páginas e experiência do usuário.",
+   "descricao_completa": "Plataforma web desenvolvida com foco em divulgação e organização de informações, aplicando conceitos de desenvolvimento front-end, estruturação de páginas e experiência do usuário.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
-    "dev"
+    "dev",
+    "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/achadubom/capa.webp?v=mw0yg0vp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/achadubom/capa.webp?v=mwf5qtje",
    "galeria": [
     {
      "h": 900,
@@ -1689,12 +2051,14 @@
    "tecnologias": [
     "HTML",
     "CSS",
-    "JavaScript"
+    "JavaScript",
+    "Claude Code"
    ],
    "funcionalidades": null,
    "conquistas": null,
    "link_projeto": "https://achadubom.com.br",
    "link_github": "https://github.com/matteusbonotto/achadubom/tree/main",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1704,12 +2068,12 @@
     "en": {
      "titulo": "Achadubom",
      "descricao_curta": "Deals showcase with search, category filters and trending products, built for people who shop on their phones.",
-     "descricao_completa": "Web platform focused on promoting and organizing information, applying front-end development, page structure and user experience concepts."
+     "descricao_completa": "Web platform focused on promoting and organizing information, applying front-end development, page structure and user experience concepts.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "titulo": "Achadubom",
      "descricao_curta": "Vitrina de ofertas con búsqueda, filtros por categoría y productos en tendencia, pensada para quien compra desde el móvil.",
-     "descricao_completa": "Plataforma web enfocada en divulgar y organizar información, aplicando conceptos de desarrollo front-end, estructuración de páginas y experiencia de usuario."
+     "descricao_completa": "Plataforma web enfocada en divulgar y organizar información, aplicando conceptos de desarrollo front-end, estructuración de páginas y experiencia de usuario.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -1724,7 +2088,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/importaccount-trinus/capa.webp?v=mvq50znt",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/importaccount-trinus/capa.webp?v=mwf5qwm1",
    "galeria": [
     {
      "h": 868,
@@ -1741,6 +2105,7 @@
    "conquistas": null,
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/import-account-trinus",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1770,7 +2135,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/fofuxa-fashion/capa.webp?v=mvq511bb",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/fofuxa-fashion/capa.webp?v=mwf5qyej",
    "galeria": [
     {
      "h": 789,
@@ -1801,6 +2166,7 @@
    "conquistas": null,
    "link_projeto": "https://cartaofofuxa.web.app/",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1830,7 +2196,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/rodolfo-seifert/capa.webp?v=mvq512z0",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/rodolfo-seifert/capa.webp?v=mwf5r0gw",
    "galeria": [
     {
      "h": 789,
@@ -1861,6 +2227,7 @@
    "conquistas": null,
    "link_projeto": "https://contatorodolfogseifert.web.app/",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1885,13 +2252,14 @@
    "titulo": "TaskAssistant Americanas",
    "papel": null,
    "descricao_curta": "Formulário que gera tarefas de QA no padrão do time da Americanas, com passos e resultados esperados prontos para colar.",
-   "descricao_completa": "Ferramenta web desenvolvida para auxiliar times de QA na formatação e padronização de tarefas, otimizando a criação de demandas, organização de informações e comunicação entre áreas técnicas.",
+   "descricao_completa": "Ferramenta web desenvolvida para auxiliar times de QA na formatação e padronização de tarefas, otimizando a criação de demandas, organização de informações e comunicação entre áreas técnicas.\r\n\r\nComo a IA entrou: desenvolvido com apoio de IA, com revisão e testes meus.",
    "categoria": "qa",
    "categorias": [
     "qa",
-    "dev"
+    "dev",
+    "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/taskassistant-americanas/capa.webp?v=mvq515h7",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/taskassistant-americanas/capa.webp?v=mwf5r3n4",
    "galeria": [
     {
      "h": 789,
@@ -1945,6 +2313,7 @@
    "conquistas": null,
    "link_projeto": "https://qaformtaskformater.web.app/",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -1954,12 +2323,12 @@
     "en": {
      "titulo": "TaskAssistant Americanas",
      "descricao_curta": "Form that generates QA tasks in the Americanas team format, with steps and expected results ready to paste.",
-     "descricao_completa": "Web tool that helps QA teams format and standardize tasks, speeding up request creation, information organization and communication between technical areas."
+     "descricao_completa": "Web tool that helps QA teams format and standardize tasks, speeding up request creation, information organization and communication between technical areas.\r\n\r\nHow AI was used: built with AI support, with my own review and tests."
     },
     "es": {
      "titulo": "TaskAssistant Americanas",
      "descricao_curta": "Formulario que genera tareas de QA en el formato del equipo de Americanas, con pasos y resultados esperados listos para pegar.",
-     "descricao_completa": "Herramienta web que ayuda a los equipos de QA a formatear y estandarizar tareas, agilizando la creación de demandas, la organización de información y la comunicación entre áreas técnicas."
+     "descricao_completa": "Herramienta web que ayuda a los equipos de QA a formatear y estandarizar tareas, agilizando la creación de demandas, la organización de información y la comunicación entre áreas técnicas.\r\n\r\nCómo entró la IA: desarrollado con apoyo de IA, con mi revisión y mis pruebas."
     }
    }
   },
@@ -1974,7 +2343,7 @@
    "categorias": [
     "qa"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/importproducts-americanas/capa.webp?v=mvq516n1",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/importproducts-americanas/capa.webp?v=mwf5r5u9",
    "galeria": [
     {
      "h": 900,
@@ -1991,6 +2360,7 @@
    "conquistas": null,
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/ad_import_product",
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2020,7 +2390,7 @@
    "categorias": [
     "data"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-produtos/capa.webp?v=mvq51ar5",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-produtos/capa.webp?v=mwf5rc61",
    "galeria": [
     {
      "h": 830,
@@ -2049,6 +2419,7 @@
    ],
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/BI-Dashboard-de-Produtos",
+   "documentos": [],
    "data_projeto": "2023-12-18",
    "destaque": false,
    "bloqueado": false,
@@ -2100,7 +2471,7 @@
    "categorias": [
     "data"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-perfil/capa.webp?v=mvq51bri",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-perfil/capa.webp?v=mwf5rdum",
    "galeria": [
     {
      "h": 830,
@@ -2129,6 +2500,7 @@
    ],
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/BI-Dashboard-Analise-de-Perfil",
+   "documentos": [],
    "data_projeto": "2023-12-18",
    "destaque": false,
    "bloqueado": false,
@@ -2180,7 +2552,7 @@
    "categorias": [
     "data"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-sac/capa.webp?v=mvq51czb",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-sac/capa.webp?v=mwf5rffb",
    "galeria": [
     {
      "h": 824,
@@ -2209,6 +2581,7 @@
    ],
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/BI-Dashboard-SAC",
+   "documentos": [],
    "data_projeto": "2023-12-18",
    "destaque": false,
    "bloqueado": false,
@@ -2260,7 +2633,7 @@
    "categorias": [
     "data"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-vendas/capa.webp?v=mvq51dy8",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/dashboard-vendas/capa.webp?v=mwf5rh7k",
    "galeria": [
     {
      "h": 834,
@@ -2289,6 +2662,7 @@
    ],
    "link_projeto": null,
    "link_github": "https://github.com/matteusbonotto/BI-Dashboard-de-Vendas",
+   "documentos": [],
    "data_projeto": "2023-12-18",
    "destaque": false,
    "bloqueado": false,
@@ -2340,7 +2714,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-bntt/01-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-bntt/capa.webp?v=mwf5rrbv",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-bntt/01-01-capa.webp",
@@ -2395,6 +2769,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-bntt/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2479,6 +2854,10 @@
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-condonotto/03-09-aplicacoes.webp",
      "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-condonotto/03-10-mockups.webp",
+     "dispositivo": "desktop"
     }
    ],
    "tecnologias": [
@@ -2497,6 +2876,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-condonotto/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2544,7 +2924,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nosso-paraiso-bio/04-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-nosso-paraiso-bio/capa.webp?v=mwf5s3aa",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nosso-paraiso-bio/04-01-capa.webp",
@@ -2599,6 +2979,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nosso-paraiso-bio/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2646,7 +3027,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-evangeligo/05-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-evangeligo/capa.webp?v=mwf5s904",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-evangeligo/05-01-capa.webp",
@@ -2701,6 +3082,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-evangeligo/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2748,7 +3130,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-matheus-bonotto/06-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-matheus-bonotto/capa.webp?v=mwf5sf7l",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-matheus-bonotto/06-01-capa.webp",
@@ -2803,6 +3185,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-matheus-bonotto/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2850,7 +3233,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qa-toolbar-sandbox/07-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-qa-toolbar-sandbox/capa.webp?v=mwf5skpn",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qa-toolbar-sandbox/07-01-capa.webp",
@@ -2905,6 +3288,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qa-toolbar-sandbox/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -2952,7 +3336,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-zunido/08-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-zunido/capa.webp?v=mwf5sr1u",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-zunido/08-01-capa.webp",
@@ -3007,6 +3391,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-zunido/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3054,7 +3439,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-achadubom/09-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-achadubom/capa.webp?v=mwf5swc2",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-achadubom/09-01-capa.webp",
@@ -3109,6 +3494,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-achadubom/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3156,7 +3542,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-colonia-nerd/10-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-colonia-nerd/capa.webp?v=mwf5t217",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-colonia-nerd/10-01-capa.webp",
@@ -3211,6 +3597,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-colonia-nerd/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3258,7 +3645,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-mundo-tech-informatica/11-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-mundo-tech-informatica/capa.webp?v=mwf5t7ri",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-mundo-tech-informatica/11-01-capa.webp",
@@ -3313,6 +3700,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-mundo-tech-informatica/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3360,7 +3748,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-campwine/12-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-campwine/capa.webp?v=mwf5tdu0",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-campwine/12-01-capa.webp",
@@ -3415,6 +3803,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-campwine/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3462,7 +3851,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-cia/13-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-cia/capa.webp?v=mwf5tj18",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-cia/13-01-capa.webp",
@@ -3517,6 +3906,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-cia/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3564,7 +3954,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-scriptguard/14-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-scriptguard/capa.webp?v=mwf5toxj",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-scriptguard/14-01-capa.webp",
@@ -3619,6 +4009,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-scriptguard/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3666,7 +4057,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-breno-padovani/15-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-breno-padovani/capa.webp?v=mwf5tuvm",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-breno-padovani/15-01-capa.webp",
@@ -3721,6 +4112,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-breno-padovani/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3768,7 +4160,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-hyperhelp/16-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-hyperhelp/capa.webp?v=mwf5tzy5",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-hyperhelp/16-01-capa.webp",
@@ -3823,6 +4215,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-hyperhelp/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3870,7 +4263,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-monumentos-marmores/17-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-monumentos-marmores/capa.webp?v=mwf5u5tx",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-monumentos-marmores/17-01-capa.webp",
@@ -3925,6 +4318,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-monumentos-marmores/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -3972,7 +4366,7 @@
    "categorias": [
     "design"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nuasp/18-01-capa.webp",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/marca-nuasp/capa.webp?v=mwf5ubx9",
    "galeria": [
     {
      "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nuasp/18-01-capa.webp",
@@ -4027,6 +4421,7 @@
    "conquistas": [],
    "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-nuasp/manual-de-marca.pdf",
    "link_github": null,
+   "documentos": [],
    "data_projeto": null,
    "destaque": false,
    "bloqueado": false,
@@ -4060,6 +4455,109 @@
       "Aplicaciones de la marca"
      ],
      "descricao_completa": "Creé el logotipo y el manual de marca de NUASP. El manual explica el concepto del símbolo, las variaciones de color (a color, monocromática, en relieve), la paleta con la psicología de los colores, la tipografía, las reglas de uso y ejemplos de aplicación."
+    }
+   }
+  },
+  {
+   "id": "9c1d9d73-067b-473e-9995-17ce3b3ba16d",
+   "slug": "marca-qallor",
+   "titulo": "QAllor",
+   "papel": "Designer: logotipo e identidade visual",
+   "descricao_curta": "Identidade visual de QAllor: logotipo, variações, paleta, tipografia e aplicações.",
+   "descricao_completa": "Criei o logotipo e o manual de marca de QAllor. O manual explica o conceito do símbolo, as variações de cor (colorida, monocromática, em relevo), a paleta com a psicologia das cores, a tipografia, as regras de uso e exemplos de aplicação.",
+   "categoria": "design",
+   "categorias": [
+    "design"
+   ],
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-01-capa.webp",
+   "galeria": [
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-01-capa.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-02-conceito.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-03-logotipo.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-04-variacoes.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-05-paleta.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-06-psicologia.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-07-tipografia.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-08-usos.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/19-09-aplicacoes.webp",
+     "dispositivo": "desktop"
+    }
+   ],
+   "tecnologias": [
+    "Branding",
+    "Logotipo",
+    "Manual de marca"
+   ],
+   "funcionalidades": [
+    "Conceito e construção do logotipo",
+    "Variações de cor e versão em relevo",
+    "Paleta e psicologia das cores",
+    "Tipografia",
+    "Regras de uso",
+    "Aplicações da marca"
+   ],
+   "conquistas": [],
+   "link_projeto": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/branding/marca-qallor/manual-de-marca.pdf",
+   "link_github": null,
+   "documentos": [],
+   "data_projeto": null,
+   "destaque": false,
+   "bloqueado": false,
+   "professional_history_id": null,
+   "ordem": 317,
+   "i18n": {
+    "en": {
+     "papel": "Designer: logo and visual identity",
+     "conquistas": [],
+     "descricao_curta": "Visual identity for QAllor: logo, variations, palette, typography and applications.",
+     "funcionalidades": [
+      "Logo concept and construction",
+      "Color variations and embossed version",
+      "Palette and color psychology",
+      "Typography",
+      "Usage rules",
+      "Brand applications"
+     ],
+     "descricao_completa": "I designed the logo and brand guidelines for QAllor. The guide covers the symbol concept, color variations (full color, monochrome, embossed), the palette and its color psychology, typography, usage rules and application examples."
+    },
+    "es": {
+     "papel": "Diseñador: logotipo e identidad visual",
+     "conquistas": [],
+     "descricao_curta": "Identidad visual de QAllor: logotipo, variaciones, paleta, tipografía y aplicaciones.",
+     "funcionalidades": [
+      "Concepto y construcción del logotipo",
+      "Variaciones de color y versión en relieve",
+      "Paleta y psicología de los colores",
+      "Tipografía",
+      "Reglas de uso",
+      "Aplicaciones de la marca"
+     ],
+     "descricao_completa": "Creé el logotipo y el manual de marca de QAllor. El manual explica el concepto del símbolo, las variaciones de color (a color, monocromática, en relieve), la paleta con la psicología de los colores, la tipografía, las reglas de uso y ejemplos de aplicación."
     }
    }
   }

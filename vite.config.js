@@ -13,6 +13,6 @@ function paginas(dir = '.', saida = {}) {
 }
 
 export default defineConfig({
-  build: { rollupOptions: { input: paginas() } },
+  build: { rollupOptions: { input: { ...paginas(), '404': '404.html' } } }, // 404.html: o Firebase a serve para endereços que não existem
   test: { include: ['tests/unit/**/*.test.js'] },
 });

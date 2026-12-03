@@ -1,0 +1,33 @@
+/* Página 404 do Matheus: o erro vira um teste do Playwright que falha. Usa os tokens de base.css (claro/escuro). */
+.erro-corpo { min-height: 100svh; display: flex; flex-direction: column; background:
+  radial-gradient(60rem 36rem at 85% -10%, rgba(var(--acento-rgb), .14), transparent 60%),
+  linear-gradient(var(--linha) 1px, transparent 1px) 0 0 / 56px 56px,
+  linear-gradient(90deg, var(--linha) 1px, transparent 1px) 0 0 / 56px 56px, var(--bg); }
+.erro-pular { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--tinta); color: var(--bg); padding: 10px 16px; border-radius: 8px; } .erro-pular:focus { left: 8px; }
+.erro-topo { padding: 18px var(--margem); }
+.erro-marca { display: inline-flex; align-items: center; gap: 12px; font-weight: 650; letter-spacing: -.01em; } .erro-marca img { border-radius: 8px; }
+.erro { flex: 1; width: min(var(--largura), 100%); margin: 0 auto; padding: clamp(20px, 5svh, 56px) var(--margem) clamp(36px, 8svh, 88px); display: grid; align-items: center; gap: clamp(28px, 5vw, 64px); }
+.erro-texto { display: grid; justify-items: start; gap: 16px; min-width: 0; }
+.erro-rotulo { font: 500 .78rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--acento); }
+.erro-num { font-weight: 850; font-stretch: 125%; font-size: clamp(5.2rem, 3rem + 14vw, 11.5rem); line-height: .82; letter-spacing: -.05em; color: transparent; -webkit-text-stroke: 2px var(--acento); font-variant-numeric: tabular-nums; user-select: none; }
+.erro h1 { font-size: clamp(1.7rem, 1.1rem + 2.4vw, 3rem); font-weight: 750; font-stretch: 85%; letter-spacing: -.03em; line-height: 1.02; }
+.erro-sub { color: var(--tinta-2); max-width: 46ch; }
+.erro-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.erro-links { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 500 .85rem var(--mono); }
+.erro-links a { color: var(--tinta-2); padding-block: 8px; border-bottom: 1px solid var(--linha-forte); } .erro-links a:hover { color: var(--acento); border-color: var(--acento); }
+
+.erro-terminal { background: #0E0E10; color: #D8D8D4; border: 1px solid rgba(255, 255, 255, .12); border-radius: 16px; box-shadow: var(--sombra); overflow: hidden; min-width: 0; margin: 0; }
+.erro-terminal-barra { display: flex; align-items: center; gap: 7px; padding: 12px 16px; background: #17171A; border-bottom: 1px solid rgba(255, 255, 255, .08); font: 500 .74rem var(--mono); color: #8C8C92; }
+.erro-terminal-barra i { width: 11px; height: 11px; border-radius: 50%; background: #3A3A40; } .erro-terminal-barra i:first-child { background: #FF6B6B; } .erro-terminal-barra i:nth-child(2) { background: #F5C451; } .erro-terminal-barra i:nth-child(3) { background: #3CC6B8; }
+.erro-terminal-barra span { margin-left: auto; }
+.erro-terminal-corpo { margin: 0; padding: 18px 18px 22px; font: 400 clamp(.72rem, .66rem + .3vw, .84rem)/1.75 var(--mono); white-space: normal; }
+.erro-terminal-corpo code { display: block; font: inherit; }
+.erro-terminal .l { display: block; white-space: pre-wrap; overflow-wrap: anywhere; min-height: 1.75em; animation: erro-linha .35s var(--curva) both; animation-delay: calc(var(--i) * .22s + .2s); }
+.erro-terminal .dim { color: #75757C; font-weight: 400; } .erro-terminal .vm { color: #FF6B6B; } .erro-terminal .vd { color: #3CC6B8; }
+.erro-terminal b { font-weight: 600; } .erro-terminal .caminho { color: #F5C451; } .erro-terminal .dica { color: #3CC6B8; }
+.cursor { display: inline-block; width: .55em; height: 1.05em; margin-left: 4px; vertical-align: -.2em; background: #3CC6B8; animation: erro-pisca 1.1s steps(1) infinite; }
+.erro-rodape { padding: 0 var(--margem) 22px; color: var(--tinta-3); font: 400 .78rem var(--mono); }
+@keyframes erro-linha { from { opacity: 0; transform: translateX(-6px); } }
+@keyframes erro-pisca { 50% { opacity: 0; } }
+@media (min-width: 960px) { .erro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); } }
+@media (prefers-reduced-motion: reduce) { .erro-terminal .l, .cursor { animation: none; } }

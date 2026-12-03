@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>404 · Página não encontrada | Matheus Bonotto</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EEEEEC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="erro-corpo">
+<a class="erro-pular" href="#conteudo" data-i="pular">Pular para o conteúdo</a>
+<header class="erro-topo">
+  <a class="erro-marca" href="/" data-rota="/" aria-label="Início · Matheus Bonotto">
+    <img src="/media/logo-64.webp" srcset="/media/logo-128.webp 2x" alt="" width="34" height="34"><span>Matheus Bonotto</span>
+  </a>
+</header>
+<main id="conteudo" class="erro">
+  <section class="erro-texto" aria-labelledby="erro-titulo">
+    <p class="erro-rotulo" data-i="rotulo">Erro 404</p>
+    <p class="erro-num" aria-hidden="true">404</p>
+    <h1 id="erro-titulo" data-i="titulo">Página não encontrada</h1>
+    <p class="erro-sub" data-i="texto">O endereço pode ter mudado, ter sido digitado errado ou nunca ter existido. Como bom QA, já registrei o bug: a correção é voltar ao início.</p>
+    <div class="erro-acoes">
+      <a class="btn btn-acento" href="/" data-rota="/"><span data-i="inicio">Voltar ao início</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-linha" href="/projetos/" data-rota="/projetos/" data-i="projetos">Ver projetos</a>
+    </div>
+    <nav class="erro-links" aria-label="Páginas" data-i-aria="paginas">
+      <a href="/competencias/" data-rota="/competencias/" data-i="competencias">Competências</a>
+      <a href="/trajetoria/" data-rota="/trajetoria/" data-i="trajetoria">Trajetória</a>
+      <a href="/contato/" data-rota="/contato/" data-i="contato">Contato</a>
+      <a href="/cv/" data-rota="/cv/">CV</a>
+    </nav>
+  </section>
+  <figure class="erro-terminal" role="img" aria-label="Saída simulada de um teste do Playwright que falha com status 404">
+    <div class="erro-terminal-barra" aria-hidden="true"><i></i><i></i><i></i><span>playwright · rota.spec.ts</span></div>
+    <pre class="erro-terminal-corpo" aria-hidden="true"><code><span class="l" style="--i:0"><b class="dim">$</b> npx playwright test rota.spec.ts</span>
+<span class="l dim" style="--i:1">Running 1 test using 1 worker</span>
+<span class="l" style="--i:2"> </span>
+<span class="l" style="--i:3"><b class="vm">✘</b>  1 [chromium] › rota.spec.ts:3 › <span data-i="teste">a página existe</span></span>
+<span class="l" style="--i:4"> </span>
+<span class="l" style="--i:5">   Error: expect(response.status()).toBe(200)</span>
+<span class="l" style="--i:6">   <b class="dim">Expected:</b> <b class="vd">200</b></span>
+<span class="l" style="--i:7">   <b class="dim">Received:</b> <b class="vm">404</b></span>
+<span class="l" style="--i:8">   <b class="dim">Request:</b>  GET <span class="caminho" data-caminho>/</span></span>
+<span class="l" style="--i:9"> </span>
+<span class="l" style="--i:10"><b class="vm">1 failed</b></span>
+<span class="l" style="--i:11"><b class="dim">//</b> <span class="dica" data-i="dica">correção sugerida: voltar ao início</span><i class="cursor"></i></span></code></pre>
+  </figure>
+</main>
+<footer class="erro-rodape"><small>© <span data-ano>2026</span> Matheus Bonotto</small></footer>
+<script type="module" src="/src/erro.js"></script>
+</body>
+</html>

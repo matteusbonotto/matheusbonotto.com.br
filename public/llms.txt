@@ -1,0 +1,13 @@
+# Matheus Bonotto
+
+> QA Engineer e Analista de Testes com 6 anos de experiência (Samsung, Americanas, Cinemark LATAM, fintechs). Testes manuais, automação com Playwright e Robot Framework, certificação CTFL e Shift-left. Aberto a vagas de QA remotas e a projetos freelance.
+
+Fundador da Squidev (https://squidev.com.br), software house de Campinas (SP).
+
+## Páginas
+
+- [Competências](https://matheusbonotto.com.br/competencias): ferramentas e práticas de QA
+- [Trajetória](https://matheusbonotto.com.br/trajetoria): experiência profissional
+- [Projetos](https://matheusbonotto.com.br/projetos): projetos e estudos de caso
+- [Currículo](https://matheusbonotto.com.br/cv): currículo completo
+- [Contato](https://matheusbonotto.com.br/contato)
