@@ -957,7 +957,7 @@
    "titulo": "Condonotto",
    "papel": "Fundador: produto, desenvolvimento, QA e operação",
    "descricao_curta": "App para condomínios que roda no navegador: encomendas pela foto, visitas, avisos, enquetes e mapa do condomínio.",
-   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários condomínios. A portaria fotografa a etiqueta da encomenda e o app preenche nome e unidade; o morador recebe a notificação com a foto e assina na retirada. Visitantes se cadastram por um link, e síndico e administradora acompanham ocorrências, enquetes e documentos num só painel.\n\nÉ uma PWA (abre no navegador e fica na tela inicial, sem loja de aplicativos), em português, inglês e espanhol, com dados isolados por condomínio, verificação em duas etapas para a gestão, notificações por e-mail e push e assinatura mensal com período grátis.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários condomínios. A portaria fotografa a etiqueta da encomenda e o app preenche nome e unidade; o morador recebe a notificação com a foto e assina na retirada. Visitantes se cadastram por um link, e síndico e administradora acompanham ocorrências, enquetes e documentos num só painel.\n\nÉ uma PWA (abre no navegador e fica na tela inicial, sem loja de aplicativos), em português, inglês e espanhol, com dados isolados por condomínio, verificação em duas etapas para a gestão, notificações por e-mail e push e assinatura mensal com período grátis.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
@@ -1099,11 +1099,11 @@
     "Em produção, com o primeiro condomínio usando no dia a dia",
     "Isolamento de dados por condomínio testado com RLS"
    ],
-   "link_projeto": "https://condonotto.web.app",
+   "link_projeto": "https://condonotto.com.br",
    "link_github": null,
    "documentos": [],
    "data_projeto": null,
-   "destaque": false,
+   "destaque": true,
    "bloqueado": false,
    "professional_history_id": null,
    "ordem": 3,
@@ -1124,7 +1124,7 @@
       "Each building's own brand and colors",
       "Documents with expiry alerts"
      ],
-     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a multi-building platform. The front desk photographs the parcel label and the app fills in the name and unit; residents get a notification with the photo and sign on pickup. Visitors register through a link, and managers follow incidents, polls and documents in a single dashboard.\n\nIt is a PWA (opens in the browser and lives on the home screen, no app store), in Portuguese, English and Spanish, with data isolated per building, two-step verification for managers, e-mail and push notifications and a monthly subscription with a free trial.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
+     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a multi-building platform. The front desk photographs the parcel label and the app fills in the name and unit; residents get a notification with the photo and sign on pickup. Visitors register through a link, and managers follow incidents, polls and documents in a single dashboard.\n\nIt is a PWA (opens in the browser and lives on the home screen, no app store), in Portuguese, English and Spanish, with data isolated per building, two-step verification for managers, e-mail and push notifications and a monthly subscription with a free trial.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Fundador: producto, desarrollo, QA y operación",
@@ -1142,7 +1142,7 @@
       "Marca y colores de cada condominio",
       "Documentos con aviso de vencimiento"
      ],
-     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios condominios. La portería fotografía la etiqueta del paquete y la app completa el nombre y la unidad; el residente recibe la notificación con la foto y firma al retirarlo. Las visitas se registran por un enlace, y el administrador sigue incidencias, encuestas y documentos en un solo panel.\n\nEs una PWA (se abre en el navegador y queda en la pantalla de inicio, sin tienda de apps), en portugués, inglés y español, con datos aislados por condominio, verificación en dos pasos para la gestión, notificaciones por e-mail y push y suscripción mensual con período gratis.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
+     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios condominios. La portería fotografía la etiqueta del paquete y la app completa el nombre y la unidad; el residente recibe la notificación con la foto y firma al retirarlo. Las visitas se registran por un enlace, y el administrador sigue incidencias, encuestas y documentos en un solo panel.\n\nEs una PWA (se abre en el navegador y queda en la pantalla de inicio, sin tienda de apps), en portugués, inglés y español, con datos aislados por condominio, verificación en dos pasos para la gestión, notificaciones por e-mail y push y suscripción mensual con período gratis.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },

@@ -116,13 +116,14 @@ test('projetos: filtros, busca, modal com galeria e fechamento', async ({ page }
   await expect(visiveis()).toHaveCount(dados.projetos.filter(p => (p.categorias || []).includes('data')).length);
   await page.getByRole('tab', { name: /Todos/ }).click();
   await page.locator('[data-busca]').fill('playwright');
-  await expect(visiveis().first()).toContainText(/Playwright/i);
+  await expect(visiveis().first()).toHaveAttribute('data-texto', /playwright/); // a busca também olha as tecnologias, que o cartão não mostra todas
   await page.locator('[data-busca]').fill('xyzxyz');
   await expect(page.locator('[data-nenhum]')).toBeVisible();
   await page.locator('[data-busca]').fill('');
 
   const comGaleria = dados.projetos.find(p => p.galeria?.some(g => g.dispositivo === 'mobile'));
-  await page.locator(`[data-abrir-projeto="${comGaleria.slug}"]`).first().click();
+  await page.locator('[data-busca]').fill(comGaleria.titulo.toLowerCase()); // projetos secundários só aparecem no "Todos" quando buscados
+  await page.locator(`[data-abrir-projeto="${comGaleria.slug}"]:visible`).first().click();
   const modal = page.locator('[data-modal]');
   await expect(modal).toBeVisible();
   await expect(page).toHaveURL(new RegExp(`#projeto/${comGaleria.slug}$`));
