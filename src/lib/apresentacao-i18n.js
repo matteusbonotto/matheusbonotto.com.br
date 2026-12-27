@@ -408,9 +408,9 @@ const DIC = [
 "El Azure DevOps de la empresa tiene reglas rígidas y varios socios en el mismo proyecto: el equipo no podía crear campos, paneles ni flujos propios, y la información quedaba dispersa entre el board, hojas de cálculo y Slack."
 ],
 [
-"Construí o Stark Hub, que lê o Azure DevOps por um backend seguro e soma o que faltava: Quality Board, Meus Itens para Dev e QA, governança com horas x meta, colaboradores e importação de work items.",
-"I built Stark Hub, which reads Azure DevOps through a secure backend and adds what was missing: Quality Board, My Items for Dev and QA, governance with hours vs. goal, team members and work item import.",
-"Construí Stark Hub, que lee Azure DevOps mediante un backend seguro y suma lo que faltaba: Quality Board, Mis Ítems para Dev y QA, gobernanza con horas vs. meta, colaboradores e importación de work items."
+"Construí o Stark Hub, que lê e grava no Azure DevOps e soma o que faltava: Kanban de QA, planos de teste, quadro da daily, governança, relatórios em PDF e avisos no Slack.",
+"I built Stark Hub, which reads from and writes to Azure DevOps and adds what was missing: QA Kanban, test plans, a daily board, governance, PDF reports and Slack alerts.",
+"Construí Stark Hub, que lee y escribe en Azure DevOps y suma lo que faltaba: Kanban de QA, planes de prueba, tablero de la daily, gobernanza, informes en PDF y avisos en Slack."
 ],
 [
 "Dev, QA e gestão com ferramentas sob medida e uma visão única de qualidade, horas e pessoas, sem interferir no Azure DevOps da empresa.",
@@ -418,9 +418,9 @@ const DIC = [
 "Dev, QA y gestión con herramientas a medida y una visión única de calidad, horas y personas, sin interferir en el Azure DevOps de la empresa."
 ],
 [
-"Acesso por perfil (Dev, QA e Gestão) e nenhum token exposto no navegador.",
-"Access by role (Dev, QA and Management) and no token exposed in the browser.",
-"Acceso por perfil (Dev, QA y Gestión) y ningún token expuesto en el navegador."
+"Acesso por perfil (Dev, QA, gestão e gerência) e login Google restrito ao domínio da empresa.",
+"Access by role (Dev, QA, team leads and management) and Google login restricted to the company domain.",
+"Acceso por perfil (Dev, QA, gestión y gerencia) y login de Google restringido al dominio de la empresa."
 ],
 [
 "Explique o \"porquê\": regras do Azure e muitos parceiros. Mostre um módulo por perfil: Meus Itens (Dev), Quality Board (QA) e Governança (gestão).",

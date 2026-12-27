@@ -647,124 +647,165 @@
    "slug": "stark-hub",
    "titulo": "Stark Hub",
    "papel": "Idealização, produto e desenvolvimento",
-   "descricao_curta": "Plataforma de governança, QA e produtividade construída sobre o fluxo real do Azure DevOps, será escalada para outros times do projeto.",
-   "descricao_completa": "Stark Hub é uma plataforma interna de governança, QA e produtividade da equipe, construída a partir do fluxo de trabalho real com Azure DevOps. A solução reúne em um só lugar informações que antes ficavam espalhadas entre o board do Azure, planilhas de horas e conversas no Slack, centralizando o acompanhamento de QA, itens do dia a dia, horas de trabalho e governança do time.\n\nO frontend em React é uma reconstrução componentizada do protótipo stark-hub-script, preservando login, autenticação e navegação lateral, com cada módulo pós-login isolado em componentes próprios.\n\nA plataforma conta com módulos como Quality Board, Meus Itens, Governança do Time, Colaboradores, Import Work Items e Configurações. O Quality Board oferece visão geral dos work items em fluxo de QA, com filtros, gráficos de status por ambiente e país, além de métricas por QA responsável. O módulo Meus Itens exibe cards pessoais para Devs ou cards atribuídos, QA responsável e itens testados para QAs, com resultados de teste integrados.\n\nA Governança do Time centraliza horas x meta, cards sem apontamento, distribuição por país e relatório executivo para gestão. O módulo de Colaboradores organiza identidade, avatar, papéis como Dev, QA e Gestão, além de aliases usados para cruzar dados do Azure com evidências de teste. O Import Work Items permite importar hierarquias de work items do Azure DevOps com pré-visualização antes da confirmação.\n\nOs níveis de acesso são separados por perfil. Devs acessam Meus Itens, Horas e Configurações pessoais. QAs acessam tudo do perfil Dev, além de Quality Board e modo QA de Meus Itens. Gestão possui acesso completo, incluindo Produto, Governança, Colaboradores, Import e Conexões globais.\n\nA segurança foi pensada para proteger dados sensíveis: o Azure DevOps é sempre acessado via backend por Edge Functions, sem PAT hardcoded ou exposto no bundle do frontend. Conexões pessoais de Devs e QAs ficam em localStorage, isoladas por usuário e navegador, enquanto configurações globais da Gestão ficam no Supabase protegidas por policy.\n\nProjeto desenvolvido por Matheus Bonotto, QA na mblabs.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "descricao_curta": "Camada de qualidade e governança sobre o Azure DevOps: testes, horas, bugs e relatórios do projeto num lugar só, com telas para Dev, QA, gestão e gerência.",
+   "descricao_completa": "O Stark Hub nasceu de uma manhã que toda equipe conhece: ninguém sabia o que estava em teste, a evidência ficava em planilha e o relatório da sprint saía tarde demais para mudar alguma coisa. Ele lê e grava direto no Azure DevOps, sem migração, e transforma cada teste registrado em evidência e em métrica.\n\nCada papel tem as suas telas. O Dev vê os próprios itens, lança horas e recebe a reprovação na hora, com o motivo. O QA trabalha num Kanban com responsável e tempo de fila, além de planos, casos, suítes e ciclos de teste. A gestão conduz a daily num quadro com bloqueios e carga por pessoa. A gerência acompanha entrega, taxa de escape de bugs, automação e a disponibilidade dos ambientes por país.\n\nOs avisos chegam pelo Slack e pelo navegador, com resumo do dia automático, e os relatórios saem em PDF em três idiomas. Por baixo, 23 Edge Functions concentram regras e validação, com login Google restrito ao domínio e RLS em todas as tabelas. O token pessoal do Azure fica só no navegador de cada pessoa.\n\nDá para explorar sem conta: a tela de entrada tem modo demonstração por papel, com dados fictícios, e um modo apresentação. Projeto desenvolvido por Matheus Bonotto, QA na mblabs.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "qa",
    "categorias": [
     "qa",
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/capa.webp?v=mwf5piwh",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/capa.webp?v=my6elhtr",
    "galeria": [
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/01-inicio-desktop.webp?v=mwetkasd",
-     "legenda": "Início: atalhos por perfil (Dev, QA e Gestão) e o resumo do dia.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-01-inicio.webp?v=my6elckf",
+     "legenda": "Início do QA: fila de teste, itens sem responsável e bugs abertos.",
      "dispositivo": "desktop"
-    },
-    {
-     "h": 1688,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/01-inicio-mobile.webp?v=mwetkb19",
-     "legenda": "Início: atalhos por perfil (Dev, QA e Gestão) e o resumo do dia.",
-     "dispositivo": "mobile"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/02-qualidade-desktop.webp?v=mwetkbaz",
-     "legenda": "Quality Board: work items em fluxo de QA, status por ambiente e país e métricas por QA.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-02-meu-trabalho.webp?v=my6elcv8",
+     "legenda": "Meu trabalho: itens, horas e testes de cada pessoa numa lista só.",
      "dispositivo": "desktop"
-    },
-    {
-     "h": 1688,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/02-qualidade-mobile.webp?v=mwetkbkr",
-     "legenda": "Quality Board: work items em fluxo de QA, status por ambiente e país e métricas por QA.",
-     "dispositivo": "mobile"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/03-kanban-daily-desktop.webp?v=mwetkbvr",
-     "legenda": "Kanban da daily: o andamento do time num quadro só, sem depender do board do Azure.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-03-daily.webp?v=my6eld63",
+     "legenda": "Kanban da daily: bloqueios, prioridades e carga aberta por pessoa.",
      "dispositivo": "desktop"
-    },
-    {
-     "h": 1688,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/03-kanban-daily-mobile.webp?v=mwetkc55",
-     "legenda": "Kanban da daily: o andamento do time num quadro só, sem depender do board do Azure.",
-     "dispositivo": "mobile"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/04-itens-desktop.webp?v=mwetkcef",
-     "legenda": "Meus Itens: cards do Dev ou do QA, com responsável e resultado dos testes.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-04-quality-board.webp?v=my6eldpt",
+     "legenda": "Kanban de qualidade: o que falta testar, com QA responsável e resultado.",
      "dispositivo": "desktop"
-    },
-    {
-     "h": 1688,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/04-itens-mobile.webp?v=mwetkcmo",
-     "legenda": "Meus Itens: cards do Dev ou do QA, com responsável e resultado dos testes.",
-     "dispositivo": "mobile"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/05-dashboard-desktop.webp?v=mwetkcwc",
-     "legenda": "Governança: horas x meta, cards sem apontamento e relatório executivo para a gestão.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-05-plano-de-teste.webp?v=my6ele49",
+     "legenda": "Plano de teste: planos, casos, suítes e ciclos com execução e aprovação.",
      "dispositivo": "desktop"
-    },
-    {
-     "h": 1688,
-     "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/05-dashboard-mobile.webp?v=mwetkd4f",
-     "legenda": "Governança: horas x meta, cards sem apontamento e relatório executivo para a gestão.",
-     "dispositivo": "mobile"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/06-colaboradores-desktop.webp?v=mwetkddf",
-     "legenda": "Colaboradores: papéis, avatares e apelidos que cruzam o Azure com as evidências de teste.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-06-painel-qualidade.webp?v=my6eledu",
+     "legenda": "Painel de qualidade: aprovação no primeiro teste e resultados por ambiente.",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-07-governanca.webp?v=my6elel5",
+     "legenda": "Governança: escopo entregue, bugs da sprint e para onde vai o trabalho.",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-08-relatorios.webp?v=my6eleuy",
+     "legenda": "Relatórios prontos para o cliente e a gestão, em PDF ou no Slack.",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-09-health-check.webp?v=my6elf46",
+     "legenda": "Health check: disponibilidade dos ambientes por país.",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/desktop-10-colaboradores.webp?v=my6elfd2",
+     "legenda": "Colaboradores: papéis, metas e aprovação de acessos.",
      "dispositivo": "desktop"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/06-colaboradores-mobile.webp?v=mwetkdle",
-     "legenda": "Colaboradores: papéis, avatares e apelidos que cruzam o Azure com as evidências de teste.",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-01-inicio.webp?v=my6elfm0",
+     "legenda": "Início do QA: fila de teste, itens sem responsável e bugs abertos.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-02-meu-trabalho.webp?v=my6elftg",
+     "legenda": "Meu trabalho: itens, horas e testes de cada pessoa numa lista só.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-03-daily.webp?v=my6elg1s",
+     "legenda": "Kanban da daily: bloqueios, prioridades e carga aberta por pessoa.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-06-painel-qualidade.webp?v=my6elg9d",
+     "legenda": "Painel de qualidade: aprovação no primeiro teste e resultados por ambiente.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-07-governanca.webp?v=my6elghs",
+     "legenda": "Governança: escopo entregue, bugs da sprint e para onde vai o trabalho.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-08-relatorios.webp?v=my6elgqy",
+     "legenda": "Relatórios prontos para o cliente e a gestão, em PDF ou no Slack.",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/stark-hub/mobile-09-health-check.webp?v=my6elgzr",
+     "legenda": "Health check: disponibilidade dos ambientes por país.",
      "dispositivo": "mobile"
     }
    ],
    "tecnologias": [
-    "I.A. Claude",
     "React",
+    "JavaScript",
     "HTML",
     "CSS",
-    "JavaScript",
+    "PWA",
     "Supabase",
-    "LocalStorage"
+    "Edge Functions",
+    "Azure DevOps API",
+    "Slack",
+    "Firebase Hosting",
+    "Claude Code"
    ],
    "funcionalidades": [
-    "Quality Board com filtros, gráficos de status por ambiente e país",
-    "Meus Itens com cards atribuídos, QA responsável e resultados de teste",
-    "Governança do time com horas x meta, cards sem apontamento e relatório executivo",
-    "Gestão de colaboradores com papéis, avatares e aliases",
-    "Importação de hierarquia de work items do Azure DevOps com pré-visualização",
-    "Configurações pessoais e globais para Azure DevOps, pipelines, Slack e metas"
+    "Kanban de QA com responsável, resultado e tempo parado na fila",
+    "Planos, casos, suítes e ciclos de teste",
+    "Kanban da daily por sprint, pessoa ou país",
+    "Painéis de qualidade, desenvolvimento e governança",
+    "Origem de cada bug (QA, cliente ou automação) e taxa de escape",
+    "Health check por país a cada 5 minutos",
+    "Relatórios em PDF em três idiomas",
+    "Avisos e resumo diário no Slack",
+    "Modo demonstração por papel, com dados fictícios"
    ],
    "conquistas": [
-    "Centralização de informações antes distribuídas entre Azure DevOps, planilhas e Slack",
-    "Reconstrução componentizada em React a partir do protótipo stark-hub-script",
-    "Separação de acesso por perfis Dev, QA e Gestão",
-    "Integração segura com Azure DevOps via backend e Edge Functions",
-    "Proteção de configurações globais no Supabase com policies"
+    "Trabalha sobre o Azure DevOps existente, sem migração",
+    "Quatro visões de acesso: Dev, QA, gestão e gerência",
+    "23 Edge Functions e RLS em todas as tabelas",
+    "App instalável, em português, inglês e espanhol"
    ],
    "link_projeto": "https://starkhub-mblabs.web.app/",
    "link_github": null,
@@ -779,43 +820,47 @@
      "papel": "Concept, product and development",
      "titulo": "Stark Hub",
      "conquistas": [
-      "Centralized information previously spread across Azure DevOps, spreadsheets and Slack",
-      "Component-based React rebuild from the stark-hub-script prototype",
-      "Role-based access for Dev, QA and Management",
-      "Secure Azure DevOps integration through backend Edge Functions",
-      "Global settings protected in Supabase with policies"
+      "Works on top of the existing Azure DevOps, with no migration",
+      "Four access views: Dev, QA, team leads and management",
+      "23 Edge Functions and RLS on every table",
+      "Installable app in Portuguese, English and Spanish"
      ],
-     "descricao_curta": "Governance, QA and productivity platform built on top of the team's real Azure DevOps workflow, being rolled out to other teams in the project.",
+     "descricao_curta": "Quality and governance layer on top of Azure DevOps: tests, hours, bugs and reports in one place, with views for Dev, QA, team leads and management.",
      "funcionalidades": [
-      "Quality Board with filters and status charts by environment and country",
-      "My Items with assigned cards, QA owner and test results",
-      "Team governance: hours vs. goal, cards without time entries and executive report",
-      "Collaborator management with roles, avatars and aliases",
-      "Azure DevOps work item hierarchy import with preview",
-      "Personal and global settings for Azure DevOps, pipelines, Slack and goals"
+      "QA Kanban with owner, result and queue time",
+      "Test plans, cases, suites and cycles",
+      "Daily Kanban by sprint, person or country",
+      "Quality, development and governance dashboards",
+      "Source of each bug (QA, client or automation) and escape rate",
+      "Health check by country every 5 minutes",
+      "PDF reports in three languages",
+      "Slack alerts and daily summary",
+      "Demo mode for each role, with fictional data"
      ],
-     "descricao_completa": "Stark Hub is an internal governance, QA and team productivity platform built from the real Azure DevOps workflow. It brings together information that used to be scattered across the Azure board, timesheets and Slack conversations, centralizing QA tracking, day-to-day work items, working hours and team governance.\n\nThe React frontend is a component-based rebuild of the stark-hub-script prototype, keeping login, authentication and side navigation, with each post-login module isolated in its own components.\n\nModules include Quality Board, My Items, Team Governance, Collaborators, Import Work Items and Settings. Quality Board gives an overview of work items in the QA flow, with filters, status charts by environment and country, and metrics per QA owner. My Items shows personal cards for developers, or assigned cards, QA owner and tested items for QAs, with integrated test results.\n\nTeam Governance centralizes hours vs. goal, cards without time entries, distribution by country and an executive report for management. Collaborators manages identity, avatar, roles (Dev, QA, Management) and the aliases used to match Azure data with test evidence. Import Work Items imports Azure DevOps work item hierarchies with a preview before confirmation.\n\nAccess levels are split by profile: developers see My Items, Hours and personal settings; QAs get everything developers have plus Quality Board and the QA mode of My Items; Management has full access, including Product, Governance, Collaborators, Import and global connections.\n\nSecurity was designed to protect sensitive data: Azure DevOps is always reached through the backend via Edge Functions, with no PAT hardcoded or exposed in the frontend bundle. Personal connections live in localStorage, isolated per user and browser, while Management's global settings live in Supabase protected by policies.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
+     "descricao_completa": "Stark Hub came from a morning every team knows: nobody could tell what was being tested, evidence lived in spreadsheets and the sprint report came out too late to change anything. It reads from and writes to Azure DevOps directly, with no migration, and turns every recorded test into evidence and into a metric.\n\nEach role gets its own screens. Developers see their items, log hours and hear about a failed test right away, with the reason. QA works on a Kanban board showing owner and queue time, plus test plans, cases, suites and cycles. Team leads run the daily on a board with blockers and workload per person. Management follows delivery, bug escape rate, automation and environment availability by country.\n\nAlerts arrive through Slack and the browser, with an automatic daily summary, and reports are exported to PDF in three languages. Underneath, 23 Edge Functions hold the rules and validation, with Google login restricted to the company domain and RLS on every table. Each person's Azure token stays only in their own browser.\n\nYou can explore it without an account: the login page has a demo mode for each role, with fictional data, and a presentation mode. Developed by Matheus Bonotto, QA at mblabs.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Idea, producto y desarrollo",
      "titulo": "Stark Hub",
      "conquistas": [
-      "Centralizó información antes dispersa entre Azure DevOps, planillas y Slack",
-      "Reconstrucción por componentes en React a partir del prototipo stark-hub-script",
-      "Acceso separado por perfiles Dev, QA y Gestión",
-      "Integración segura con Azure DevOps vía backend y Edge Functions",
-      "Configuración global protegida en Supabase con policies"
+      "Trabaja sobre el Azure DevOps existente, sin migración",
+      "Cuatro vistas de acceso: Dev, QA, gestión y gerencia",
+      "23 Edge Functions y RLS en todas las tablas",
+      "App instalable en portugués, inglés y español"
      ],
-     "descricao_curta": "Plataforma de gobernanza, QA y productividad construida sobre el flujo real de Azure DevOps, será escalada a otros equipos del proyecto.",
+     "descricao_curta": "Capa de calidad y gobernanza sobre Azure DevOps: pruebas, horas, bugs e informes en un solo lugar, con vistas para Dev, QA, gestión y gerencia.",
      "funcionalidades": [
-      "Quality Board con filtros y gráficos de estado por ambiente y país",
-      "Mis Ítems con tarjetas asignadas, QA responsable y resultados de prueba",
-      "Gobernanza: horas vs. meta, tarjetas sin registro e informe ejecutivo",
-      "Gestión de colaboradores con roles, avatares y alias",
-      "Importación de jerarquías de work items de Azure DevOps con vista previa",
-      "Configuración personal y global para Azure DevOps, pipelines, Slack y metas"
+      "Kanban de QA con responsable, resultado y tiempo en cola",
+      "Planes, casos, suites y ciclos de prueba",
+      "Kanban de la daily por sprint, persona o país",
+      "Paneles de calidad, desarrollo y gobernanza",
+      "Origen de cada bug (QA, cliente o automatización) y tasa de escape",
+      "Health check por país cada 5 minutos",
+      "Informes en PDF en tres idiomas",
+      "Avisos y resumen diario en Slack",
+      "Modo demostración por rol, con datos ficticios"
      ],
-     "descricao_completa": "Stark Hub es una plataforma interna de gobernanza, QA y productividad del equipo, construida a partir del flujo de trabajo real con Azure DevOps. Reúne en un solo lugar información que antes estaba dispersa entre el board de Azure, planillas de horas y conversaciones en Slack, centralizando el seguimiento de QA, los ítems del día a día, las horas de trabajo y la gobernanza del equipo.\n\nEl frontend en React es una reconstrucción por componentes del prototipo stark-hub-script, preservando login, autenticación y navegación lateral, con cada módulo posterior al login aislado en sus propios componentes.\n\nIncluye módulos como Quality Board, Mis Ítems, Gobernanza del Equipo, Colaboradores, Importar Work Items y Configuración. Quality Board ofrece una visión general de los work items en flujo de QA, con filtros, gráficos de estado por ambiente y país, y métricas por QA responsable. Mis Ítems muestra tarjetas personales para desarrolladores, o tarjetas asignadas, QA responsable e ítems probados para QAs, con resultados de prueba integrados.\n\nGobernanza del Equipo centraliza horas vs. meta, tarjetas sin registro de horas, distribución por país e informe ejecutivo para la gestión. Colaboradores organiza identidad, avatar, roles (Dev, QA y Gestión) y los alias usados para cruzar datos de Azure con evidencias de prueba. Importar Work Items permite importar jerarquías de Azure DevOps con vista previa antes de confirmar.\n\nLos niveles de acceso se separan por perfil: Devs acceden a Mis Ítems, Horas y configuración personal; QAs tienen todo lo de Dev más Quality Board y el modo QA de Mis Ítems; Gestión tiene acceso completo, incluyendo Producto, Gobernanza, Colaboradores, Importación y conexiones globales.\n\nLa seguridad se pensó para proteger datos sensibles: Azure DevOps siempre se accede desde el backend mediante Edge Functions, sin PAT hardcodeado ni expuesto en el bundle del frontend. Las conexiones personales quedan en localStorage, aisladas por usuario y navegador, y la configuración global de Gestión queda en Supabase protegida por policies.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
+     "descricao_completa": "Stark Hub nació de una mañana que todo equipo conoce: nadie sabía qué estaba en prueba, la evidencia quedaba en hojas de cálculo y el informe del sprint salía demasiado tarde para cambiar algo. Lee y escribe directo en Azure DevOps, sin migración, y convierte cada prueba registrada en evidencia y en métrica.\n\nCada rol tiene sus pantallas. El Dev ve sus ítems, carga horas y recibe el rechazo en el momento, con el motivo. El QA trabaja en un Kanban con responsable y tiempo en cola, además de planes, casos, suites y ciclos de prueba. La gestión conduce la daily en un tablero con bloqueos y carga por persona. La gerencia sigue la entrega, la tasa de escape de bugs, la automatización y la disponibilidad de los entornos por país.\n\nLos avisos llegan por Slack y por el navegador, con resumen diario automático, y los informes salen en PDF en tres idiomas. Por debajo, 23 Edge Functions concentran reglas y validación, con login de Google restringido al dominio y RLS en todas las tablas. El token personal de Azure queda solo en el navegador de cada persona.\n\nSe puede explorar sin cuenta: la pantalla de entrada tiene un modo demostración por rol, con datos ficticios, y un modo presentación. Proyecto desarrollado por Matheus Bonotto, QA en mblabs.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -824,110 +869,156 @@
    "slug": "evangeligo",
    "titulo": "EvangeliGO",
    "papel": "Produto completo: design, desenvolvimento, QA e marketing",
-   "descricao_curta": "Webapp PWA que transforma a construção de hábitos cristãos em uma experiência gamificada e motivadora.",
-   "descricao_completa": "EvangeliGO é uma aplicação web progressiva (PWA) para quem quer cultivar hábitos cristãos com mais constância. Combina acompanhamento da rotina espiritual com elementos de gamificação, sequências, metas e quizzes bíblicos, para tornar a jornada envolvente e fácil de manter no dia a dia.\n\nProduto em produção, com domínio próprio, deploy contínuo, indexação no Google e campanhas de aquisição.\r\n\r\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "descricao_curta": "App gratuito para ler e estudar a Bíblia um passo por dia: trilhas com aulas curtas, quizzes, missões e jogos, no celular ou no computador.",
+   "descricao_completa": "O EvangeliGO nasceu do meu próprio estudo bíblico, como o app que eu gostaria de ter tido enquanto aprendia. Ele divide a caminhada em passos pequenos: um mapa com 26 trilhas e 157 aulas curtas, quiz no fim de cada aula e nos 66 livros da Bíblia, e a resposta errada sempre volta com o versículo que explica.\n\nA Bíblia inteira está em 8 traduções, para ler ou ouvir. A rotina tem atividades do dia, missões, devocional e nove jogos. Estudar rende ouro e experiência para montar a armadura de Efésios 6, e dá para orar por um amigo, conversar e dividir uma missão. A gamificação serve ao hábito: ler nunca depende de pontos, e quem perde um dia recomeça de onde parou.\n\nÉ uma PWA sem anúncios e sem assinatura, com doação opcional por Pix. Está em produção, com domínio próprio, publicação automática depois dos testes, RLS no banco e cuidado extra com dado religioso, que a LGPD trata como sensível. A demonstração abre sem criar conta.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/capa.webp?v=mwf5pnv9",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/capa.webp?v=my6elhtq",
    "galeria": [
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-01-landing-hero.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-00-landing.webp?v=my6elckm",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-02-landing-como-funciona.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-01-jornada.webp?v=my6elcuz",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-03-landing-recursos.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-02-trilhas.webp?v=my6eld4d",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-04-app-jornada-avatar.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-03-aula-mapa.webp?v=my6elddl",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-05-app-trilhas.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-04-quiz.webp?v=my6eldn0",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-06-app-biblia.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-05-biblia.webp?v=my6eldww",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-07-app-missoes.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-06-praticar.webp?v=my6ele4i",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1438,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-08-app-jogos-tour.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-07-missoes.webp?v=my6elect",
      "dispositivo": "desktop"
     },
     {
-     "h": 775,
-     "w": 381,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-01-inicio.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/desktop-08-comunidade.webp?v=my6elek5",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-00-landing.webp?v=my6eletc",
      "dispositivo": "mobile"
     },
     {
-     "h": 777,
-     "w": 372,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-02-trilhas.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-01-jornada.webp?v=my6elf38",
      "dispositivo": "mobile"
     },
     {
-     "h": 782,
-     "w": 378,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-03-biblia.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-02-trilhas.webp?v=my6elfbf",
      "dispositivo": "mobile"
     },
     {
-     "h": 782,
-     "w": 372,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-04-missoes.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-03-aula-mapa.webp?v=my6elfl4",
      "dispositivo": "mobile"
     },
     {
-     "h": 782,
-     "w": 373,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-05-jogos.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-04-quiz.webp?v=my6elfsx",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-05-biblia.webp?v=my6elg0t",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-06-praticar.webp?v=my6elga9",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-07-missoes.webp?v=my6elgi9",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/evangeligo/mobile-08-comunidade.webp?v=my6elgso",
      "dispositivo": "mobile"
     }
    ],
    "tecnologias": [
     "React",
+    "TypeScript",
     "Vite",
-    "Html",
-    "css",
-    "Javascript",
-    "Firebase",
-    "CloudFlare",
+    "PWA",
+    "TanStack Query",
+    "Zod",
     "Supabase",
-    "brevo",
-    "google search console",
+    "Firebase Hosting",
+    "Cloudflare",
+    "Brevo",
+    "Vitest",
+    "Playwright",
+    "Google Search Console",
     "Google Ads",
     "Claude Code"
    ],
-   "funcionalidades": [],
-   "conquistas": [],
+   "funcionalidades": [
+    "26 trilhas e 157 aulas curtas num mapa",
+    "Quiz em cada aula e nos 66 livros da Bíblia",
+    "Bíblia em 8 traduções, para ler ou ouvir",
+    "Missões, atividades do dia e devocional",
+    "Nove jogos, como caça-palavras, linha do tempo e mapa bíblico",
+    "Armadura de Efésios 6, ouro e experiência",
+    "Irmãos: oração, conversa e missões em conjunto",
+    "Demonstração sem criar conta"
+   ],
+   "conquistas": [
+    "Em produção, com domínio próprio e publicação automática após os testes",
+    "Gratuito, sem anúncios e sem assinatura",
+    "Dado religioso tratado como sensível, conforme a LGPD"
+   ],
    "link_projeto": "https://evangeligo.com.br",
    "link_github": null,
    "documentos": [],
@@ -940,14 +1031,44 @@
     "en": {
      "papel": "End-to-end product: design, development, QA and marketing",
      "titulo": "EvangeliGO",
-     "descricao_curta": "PWA that turns building Christian habits into a gamified, motivating experience.",
-     "descricao_completa": "EvangeliGO is a progressive web app (PWA) for people who want to build Christian habits more consistently. It combines spiritual routine tracking with gamification, streaks, goals and Bible quizzes, to make the journey engaging and easy to keep up every day.\n\nLive product with its own domain, continuous deployment, Google indexing and acquisition campaigns.\r\n\r\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
+     "conquistas": [
+      "Live on its own domain, with automatic deployment after tests",
+      "Free, with no ads and no subscription",
+      "Religious data handled as sensitive, following LGPD"
+     ],
+     "descricao_curta": "Free app to read and study the Bible one step a day: learning paths with short lessons, quizzes, missions and games, on phone or desktop.",
+     "funcionalidades": [
+      "26 learning paths and 157 short lessons on a map",
+      "Quiz in every lesson and for all 66 books of the Bible",
+      "Bible in 8 translations, to read or listen to",
+      "Missions, daily activities and devotional",
+      "Nine games, such as word search, timeline and Bible map",
+      "Armor of Ephesians 6, gold and experience",
+      "Friends: prayer, chat and shared missions",
+      "Demo without an account"
+     ],
+     "descricao_completa": "EvangeliGO came from my own Bible study, as the app I wish I had while learning. It breaks the journey into small steps: a map with 26 learning paths and 157 short lessons, a quiz at the end of each lesson and for all 66 books of the Bible, and every wrong answer comes back with the verse that explains it.\n\nThe whole Bible is available in 8 translations, to read or listen to. The routine includes daily activities, missions, a devotional and nine games. Studying earns gold and experience to assemble the armor of Ephesians 6, and you can pray for a friend, chat and share a mission. The game serves the habit: reading never depends on points, and anyone who misses a day picks up where they left off.\n\nIt is a PWA with no ads and no subscription, with optional donations. It is live on its own domain, with automatic deployment after tests, RLS in the database and extra care with religious data, which Brazilian privacy law (LGPD) treats as sensitive. The demo opens without an account. The app is in Portuguese.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Producto completo: diseño, desarrollo, QA y marketing",
      "titulo": "EvangeliGO",
-     "descricao_curta": "PWA que convierte la construcción de hábitos cristianos en una experiencia gamificada y motivadora.",
-     "descricao_completa": "EvangeliGO es una aplicación web progresiva (PWA) para quienes desean cultivar hábitos cristianos con más constancia. Combina el seguimiento de la rutina espiritual con elementos de gamificación, rachas, metas y quizzes bíblicos, para que el camino sea atractivo y fácil de mantener cada día.\n\nProducto en producción, con dominio propio, despliegue continuo, indexación en Google y campañas de adquisición.\r\n\r\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
+     "conquistas": [
+      "En producción, con dominio propio y publicación automática tras las pruebas",
+      "Gratuita, sin anuncios y sin suscripción",
+      "Dato religioso tratado como sensible, según la LGPD"
+     ],
+     "descricao_curta": "App gratuita para leer y estudiar la Biblia un paso por día: rutas con clases cortas, quizzes, misiones y juegos, en el celular o la computadora.",
+     "funcionalidades": [
+      "26 rutas y 157 clases cortas en un mapa",
+      "Quiz en cada clase y en los 66 libros de la Biblia",
+      "Biblia en 8 traducciones, para leer o escuchar",
+      "Misiones, actividades del día y devocional",
+      "Nueve juegos, como sopa de letras, línea de tiempo y mapa bíblico",
+      "Armadura de Efesios 6, oro y experiencia",
+      "Hermanos: oración, conversación y misiones en conjunto",
+      "Demostración sin crear cuenta"
+     ],
+     "descricao_completa": "EvangeliGO nació de mi propio estudio bíblico, como la app que me habría gustado tener mientras aprendía. Divide el camino en pasos pequeños: un mapa con 26 rutas y 157 clases cortas, un quiz al final de cada clase y en los 66 libros de la Biblia, y la respuesta equivocada siempre vuelve con el versículo que la explica.\n\nLa Biblia completa está en 8 traducciones, para leer o escuchar. La rutina tiene actividades del día, misiones, devocional y nueve juegos. Estudiar da oro y experiencia para armar la armadura de Efesios 6, y se puede orar por un amigo, conversar y compartir una misión. El juego sirve al hábito: leer nunca depende de puntos, y quien pierde un día retoma donde estaba.\n\nEs una PWA sin anuncios y sin suscripción, con donación opcional. Está en producción, con dominio propio, publicación automática después de las pruebas, RLS en la base de datos y cuidado extra con el dato religioso, que la ley brasileña (LGPD) trata como sensible. La demostración se abre sin crear cuenta. La app está en portugués.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -956,121 +1077,163 @@
    "slug": "condonotto",
    "titulo": "Condonotto",
    "papel": "Fundador: produto, desenvolvimento, QA e operação",
-   "descricao_curta": "App para condomínios que roda no navegador: encomendas pela foto, visitas, avisos, enquetes e mapa do condomínio.",
-   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários condomínios. A portaria fotografa a etiqueta da encomenda e o app preenche nome e unidade; o morador recebe a notificação com a foto e assina na retirada. Visitantes se cadastram por um link, e síndico e administradora acompanham ocorrências, enquetes e documentos num só painel.\n\nÉ uma PWA (abre no navegador e fica na tela inicial, sem loja de aplicativos), em português, inglês e espanhol, com dados isolados por condomínio, verificação em duas etapas para a gestão, notificações por e-mail e push e assinatura mensal com período grátis.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "descricao_curta": "App para condomínios que abre no navegador: encomendas pela foto, visitas, portão, assembleias, zeladoria e SOS, com uma visão para cada papel.",
+   "descricao_completa": "O Condonotto nasceu do portal que fiz para o meu próprio condomínio e virou uma plataforma para vários. A portaria fotografa a etiqueta e o app preenche nome e unidade. O morador recebe o aviso com a foto e assina na retirada. Visitantes se cadastram por um link, e o morador pede a abertura do portão ou autoriza a diarista pelo celular.\n\nCada pessoa vê só o que é dela. O morador acompanha encomendas, contas, agenda e vota em enquetes e assembleias. O zelador faz ronda com checklist e foto. O síndico recebe as pendências do dia, publica comunicados por público, lança cobranças por unidade e desenha o mapa do condomínio. Um botão de SOS chama ajuda e avisa a equipe.\n\nÉ uma PWA em português, inglês e espanhol, sem loja de aplicativos. O plano Grátis atende até 30 unidades e os pagos são por assinatura, com cobrança pela Stripe. Os dados ficam isolados por condomínio com RLS em todas as tabelas, e a gestão entra com verificação em duas etapas.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/capa.webp?v=mwf5puq8",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/capa.webp?v=my6eljfg",
    "galeria": [
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-00-landing.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-00-landing.webp?v=my6elckm",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-01-morador-inicio.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-01-morador-inicio.webp?v=my6elcx1",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-02-encomendas.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-02-encomendas.webp?v=my6eld6u",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-03-visitas.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-03-visitas.webp?v=my6eldqb",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-04-areas-comuns-mapa.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-04-areas-comuns.webp?v=my6ele0t",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-05-minha-casa.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-05-minha-casa.webp?v=my6elea1",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-06-enquetes.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-06-assembleias.webp?v=my6elejc",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-07-sindico-visao-geral.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-07-portaria.webp?v=my6eleu2",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-08-sindico-ocorrencias.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-09-sindico-visao-geral.webp?v=my6elf4d",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 1278,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-09-sindico-editor-mapa.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-10-sindico-ocorrencias.webp?v=my6elfe9",
      "dispositivo": "desktop"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-00-landing.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-11-sindico-mapas.webp?v=my6elfo1",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/desktop-12-sindico-cobrancas.webp?v=my6elfyb",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-00-landing.webp?v=my6elg70",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-01-morador-inicio.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-01-morador-inicio.webp?v=my6elgg8",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-02-encomendas.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-02-encomendas.webp?v=my6elgr3",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-03-areas-comuns.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-03-visitas.webp?v=my6elh0m",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-04-minha-casa.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-04-areas-comuns.webp?v=my6elh9q",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-05-menu.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-05-minha-casa.webp?v=my6elhi4",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-06-sindico-visao-geral.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-06-assembleias.webp?v=my6elhpt",
      "dispositivo": "mobile"
     },
     {
-     "h": 799,
-     "w": 369,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-07-sindico-ocorrencias.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-07-portaria.webp?v=my6elhvy",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-08-zeladoria.webp?v=my6eli2r",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-09-sindico-visao-geral.webp?v=my6elib1",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-10-sindico-ocorrencias.webp?v=my6eliir",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-11-sindico-mapas.webp?v=my6elip0",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/condonotto/mobile-12-sindico-cobrancas.webp?v=my6eliw0",
      "dispositivo": "mobile"
     }
    ],
@@ -1089,14 +1252,19 @@
    ],
    "funcionalidades": [
     "Encomendas registradas pela foto da etiqueta",
-    "Visitantes pré-cadastrados por link",
-    "Enquetes com um voto por unidade",
-    "Mapa do condomínio desenhável",
-    "Marca e cores de cada condomínio",
-    "Documentos com aviso de vencimento"
+    "Visitantes por link, portão pelo app e pessoas autorizadas",
+    "Enquetes e assembleias com votação",
+    "Ocorrências, ronda da zeladoria, manutenção e medidores",
+    "Mapa do condomínio desenhável, por torre e andar",
+    "Cobranças por unidade e situação financeira",
+    "Botão SOS com aviso à equipe",
+    "Documentos com aviso de vencimento",
+    "Marca, cores e domínio próprios"
    ],
    "conquistas": [
     "Em produção, com o primeiro condomínio usando no dia a dia",
+    "Programa de computador registrado no INPI",
+    "Assinaturas pela Stripe em produção",
     "Isolamento de dados por condomínio testado com RLS"
    ],
    "link_projeto": "https://condonotto.com.br",
@@ -1113,36 +1281,46 @@
      "titulo": "Condonotto",
      "conquistas": [
       "Live, with the first building using it daily",
+      "Software registered at INPI, the Brazilian IP office",
+      "Stripe subscriptions in production",
       "Per-building data isolation tested with RLS"
      ],
-     "descricao_curta": "Browser-based app for residential buildings: photo-logged parcels, visitors, notices, polls and a building map.",
+     "descricao_curta": "Browser-based app for residential buildings: photo-logged parcels, visitors, gate, assemblies, maintenance and SOS, with a view for each role.",
      "funcionalidades": [
       "Parcels logged from a photo of the label",
-      "Visitors pre-registered through a link",
-      "Polls with one vote per unit",
-      "Drawable building map",
-      "Each building's own brand and colors",
-      "Documents with expiry alerts"
+      "Visitors by link, gate requests in the app and authorized people",
+      "Polls and assemblies with voting",
+      "Incidents, caretaker rounds, maintenance and meter readings",
+      "Drawable building map, by tower and floor",
+      "Charges per unit and payment status",
+      "SOS button that alerts the staff",
+      "Documents with expiry alerts",
+      "Own brand, colors and domain"
      ],
-     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a multi-building platform. The front desk photographs the parcel label and the app fills in the name and unit; residents get a notification with the photo and sign on pickup. Visitors register through a link, and managers follow incidents, polls and documents in a single dashboard.\n\nIt is a PWA (opens in the browser and lives on the home screen, no app store), in Portuguese, English and Spanish, with data isolated per building, two-step verification for managers, e-mail and push notifications and a monthly subscription with a free trial.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
+     "descricao_completa": "Condonotto started as the portal I built for my own condominium and grew into a platform for many. The front desk photographs the label and the app fills in the name and unit. Residents get an alert with the photo and sign on pickup. Visitors register through a link, and residents ask for the gate to be opened or authorize their cleaner from the phone.\n\nEach person sees only what is theirs. Residents follow parcels, bills and calendar, and vote in polls and assemblies. The caretaker does rounds with a checklist and photos. The building manager gets the day's pending items, publishes notices by audience, records charges per unit and draws the building map. An SOS button calls for help and alerts the staff.\n\nIt is a PWA in Portuguese, English and Spanish, with no app store. The Free plan covers up to 30 units and paid plans are subscriptions billed through Stripe. Data is isolated per building with RLS on every table, and managers sign in with two-step verification.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Fundador: producto, desarrollo, QA y operación",
      "titulo": "Condonotto",
      "conquistas": [
       "En producción, con el primer condominio usándolo a diario",
+      "Software registrado en el INPI, la oficina brasileña de propiedad industrial",
+      "Suscripciones con Stripe en producción",
       "Aislamiento de datos por condominio probado con RLS"
      ],
-     "descricao_curta": "App para condominios que funciona en el navegador: paquetes por foto, visitas, avisos, encuestas y mapa del condominio.",
+     "descricao_curta": "App para condominios que se abre en el navegador: paquetes por foto, visitas, portón, asambleas, mantenimiento y SOS, con una vista para cada rol.",
      "funcionalidades": [
       "Paquetes registrados con la foto de la etiqueta",
-      "Visitas pre-registradas por enlace",
-      "Encuestas con un voto por unidad",
-      "Mapa del condominio dibujable",
-      "Marca y colores de cada condominio",
-      "Documentos con aviso de vencimiento"
+      "Visitas por enlace, portón desde la app y personas autorizadas",
+      "Encuestas y asambleas con votación",
+      "Incidencias, ronda del encargado, mantenimiento y medidores",
+      "Mapa del condominio dibujable, por torre y piso",
+      "Cobros por unidad y situación financiera",
+      "Botón SOS con aviso al equipo",
+      "Documentos con aviso de vencimiento",
+      "Marca, colores y dominio propios"
      ],
-     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios condominios. La portería fotografía la etiqueta del paquete y la app completa el nombre y la unidad; el residente recibe la notificación con la foto y firma al retirarlo. Las visitas se registran por un enlace, y el administrador sigue incidencias, encuestas y documentos en un solo panel.\n\nEs una PWA (se abre en el navegador y queda en la pantalla de inicio, sin tienda de apps), en portugués, inglés y español, con datos aislados por condominio, verificación en dos pasos para la gestión, notificaciones por e-mail y push y suscripción mensual con período gratis.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
+     "descricao_completa": "Condonotto nació del portal que hice para mi propio condominio y se convirtió en una plataforma para varios. La portería fotografía la etiqueta y la app completa el nombre y la unidad. El residente recibe el aviso con la foto y firma al retirar. Las visitas se registran por un enlace, y el residente pide abrir el portón o autoriza a la empleada desde el celular.\n\nCada persona ve solo lo suyo. El residente sigue paquetes, cuentas y agenda, y vota en encuestas y asambleas. El encargado hace la ronda con checklist y foto. El administrador recibe los pendientes del día, publica comunicados por público, registra cobros por unidad y dibuja el mapa del condominio. Un botón de SOS pide ayuda y avisa al equipo.\n\nEs una PWA en portugués, inglés y español, sin tienda de apps. El plan Gratis cubre hasta 30 unidades y los pagos son por suscripción, con cobro por Stripe. Los datos están aislados por condominio con RLS en todas las tablas, y la gestión entra con verificación en dos pasos.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -1150,85 +1328,141 @@
    "id": "acb60cb0-916c-4e75-88fc-c44d50ac37b3",
    "slug": "squidev",
    "titulo": "Squidev",
-   "papel": "",
-   "descricao_curta": "Site da Squidev, minha marca de soluções digitais: serviços, forma de trabalho e formulário de contato, leve e responsivo.",
-   "descricao_completa": "Site institucional criado para representar a marca Squidev, apresentando serviços, identidade visual e presença digital, com foco em simplicidade, clareza e profissionalismo.",
+   "papel": "Fundador: marca, design, desenvolvimento e QA",
+   "descricao_curta": "Site da Squidev, minha software house em Campinas: serviços com preço aberto, produtos por assinatura e área para o cliente acompanhar o projeto.",
+   "descricao_completa": "A Squidev é a software house que fundei em Campinas em 2025. Ela cria sites, sistemas sob medida e produtos por assinatura, como o Condonotto e a QA Toolbar Sandbox.\n\nO site foi refeito do zero para vender com clareza. Cada serviço tem três tamanhos, com preço, prazo e o que entra em cada um, e explica como a conta é feita. A visita começa na superfície do mar e desce até o fundo conforme a página rola, em torno da lula que é o símbolo da marca.\n\nPor trás do site está o SquidevInk, painel próprio com login em duas etapas, em que a equipe edita o conteúdo, recebe contatos e gera propostas. O cliente acompanha o projeto dele com código e senha. O site está em português, inglês e espanhol, com HTML pronto para o Google e recursos de acessibilidade como narração, Libras, contraste e tamanho do texto.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
-    "dev"
+    "dev",
+    "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=mwf5pyv0",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=my6eli74",
    "galeria": [
     {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-01-hero.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-01-inicio.webp?v=my6elcmr",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-02-problema.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-02-problemas.webp?v=my6elcwq",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-03-sobre.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-03-trabalhos.webp?v=my6eld7u",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-04-como-ajudamos.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-04-servicos.webp?v=my6eldjq",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-05-formulario.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-05-produtos.webp?v=my6eldsr",
      "dispositivo": "desktop"
     },
     {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-01-hero.webp",
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-06-produto-condonotto.webp?v=my6ele2y",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-07-sobre.webp?v=my6elebk",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1000,
+     "w": 1600,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-08-contato.webp?v=my6elejv",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-01-inicio.webp?v=my6elev7",
      "dispositivo": "mobile"
     },
     {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-02-problema.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-02-problemas.webp?v=my6elf3q",
      "dispositivo": "mobile"
     },
     {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-03-como-ajudamos.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-03-trabalhos.webp?v=my6elfb5",
      "dispositivo": "mobile"
     },
     {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-04-contato.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-04-servicos.webp?v=my6elfnc",
      "dispositivo": "mobile"
     },
     {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-05-formulario.webp",
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-05-produtos.webp?v=my6elfv6",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-06-produto-condonotto.webp?v=my6elg38",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-07-sobre.webp?v=my6elgcf",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 1688,
+     "w": 780,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-08-contato.webp?v=my6elgk2",
      "dispositivo": "mobile"
     }
    ],
    "tecnologias": [
-    "HTML",
-    "CSS",
-    "JavaScript"
+    "React",
+    "JavaScript",
+    "Vite",
+    "React Router",
+    "GSAP",
+    "Lenis",
+    "Supabase",
+    "Firebase Hosting",
+    "Vitest",
+    "Claude Code"
    ],
-   "funcionalidades": [],
-   "conquistas": [],
+   "funcionalidades": [
+    "Serviços com preço, prazo e escopo abertos",
+    "Página própria para cada produto",
+    "Área do cliente para acompanhar o projeto",
+    "Vitrines de projetos para clientes",
+    "Painel para editar conteúdo, contatos e propostas",
+    "Português, inglês e espanhol",
+    "Narração, Libras, contraste e tamanho do texto"
+   ],
+   "conquistas": [
+    "Squidev é marca registrada no INPI",
+    "Páginas pré-renderizadas, com HTML pronto para buscadores",
+    "Contatos e documentos cifrados no banco"
+   ],
    "link_projeto": "https://squidev.com.br",
-   "link_github": "https://github.com/matteusbonotto/squidev",
+   "link_github": null,
    "documentos": [],
    "data_projeto": null,
    "destaque": false,
@@ -1237,120 +1471,44 @@
    "ordem": 4,
    "i18n": {
     "en": {
+     "papel": "Founder: brand, design, development and QA",
      "titulo": "Squidev",
-     "descricao_curta": "Website for Squidev, my digital solutions brand: services, how we work and a contact form, light and responsive.",
-     "descricao_completa": "Company website built to represent the Squidev brand, presenting services, visual identity and digital presence with a focus on simplicity, clarity and professionalism."
+     "conquistas": [
+      "Squidev is a registered trademark in Brazil (INPI)",
+      "Pre-rendered pages, with HTML ready for search engines",
+      "Leads and documents encrypted in the database"
+     ],
+     "descricao_curta": "Website for Squidev, my software house in Campinas, Brazil: services with open pricing, subscription products and a client area to follow each project.",
+     "funcionalidades": [
+      "Services with open price, timeline and scope",
+      "A dedicated page for each product",
+      "Client area to follow the project",
+      "Project showcases for clients",
+      "Admin panel for content, leads and proposals",
+      "Portuguese, English and Spanish",
+      "Narration, Brazilian Sign Language, contrast and text size"
+     ],
+     "descricao_completa": "Squidev is the software house I founded in Campinas, Brazil, in 2025. It builds websites, custom systems and subscription products such as Condonotto and QA Toolbar Sandbox.\n\nThe site was rebuilt from scratch to sell with clarity. Each service comes in three sizes, with price, timeline and what is included, and explains how the price is worked out. The visit starts at the surface of the sea and goes deeper as the page scrolls, around the squid that is the brand symbol.\n\nBehind the site is SquidevInk, our own admin panel with two-step login, where the team edits content, receives leads and generates proposals. Clients follow their own project with a code and password. The site is in Portuguese, English and Spanish, with HTML ready for Google and accessibility features such as narration, Brazilian Sign Language, contrast and text size.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
+     "papel": "Fundador: marca, diseño, desarrollo y QA",
      "titulo": "Squidev",
-     "descricao_curta": "Sitio de Squidev, mi marca de soluciones digitales: servicios, forma de trabajo y formulario de contacto, liviano y responsivo.",
-     "descricao_completa": "Sitio institucional creado para representar la marca Squidev, presentando servicios, identidad visual y presencia digital, con foco en simplicidad, claridad y profesionalismo."
-    }
-   }
-  },
-  {
-   "id": "079d3358-ecdb-43b4-a891-ce233198599b",
-   "slug": "simulador-ctfl",
-   "titulo": "Simulador CTFL (ISTQB)",
-   "papel": "Ferramenta aberta para a comunidade de QA",
-   "descricao_curta": "Simulado do exame ISTQB CTFL 4.0 com cronômetro, questões por nível cognitivo, gabarito comentado e histórico de tentativas.",
-   "descricao_completa": "Aplicação web criada para auxiliar na preparação para a certificação ISTQB CTFL v4.0, simulando o exame real com temporizador, questões categorizadas por nível cognitivo e controle de desempenho, ajudando candidatos a treinar de forma prática e objetiva.\r\n\r\nComo a IA entrou: desenvolvido com apoio de IA, com revisão e testes meus.",
-   "categoria": "qa",
-   "categorias": [
-    "qa",
-    "dev",
-    "vibe"
-   ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/capa.webp?v=mwf5q7on",
-   "galeria": [
-    {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-01-inicio.webp",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-02-questao.webp",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-03-ultima-questao.webp",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-04-resultado-gabarito.webp",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 789,
-     "w": 1261,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-05-historico.webp",
-     "dispositivo": "desktop"
-    },
-    {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-01-inicio.webp",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-02-questao.webp",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-03-paginacao.webp",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-04-resultado.webp",
-     "dispositivo": "mobile"
-    },
-    {
-     "h": 789,
-     "w": 364,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-05-historico.webp",
-     "dispositivo": "mobile"
-    }
-   ],
-   "tecnologias": [
-    "HTML",
-    "CSS",
-    "JavaScript"
-   ],
-   "funcionalidades": [],
-   "conquistas": [],
-   "link_projeto": "https://matteusbonotto.github.io/qa-simulador-ctfl/",
-   "link_github": "https://github.com/matteusbonotto/simulador-ctfl",
-   "documentos": [],
-   "data_projeto": null,
-   "destaque": true,
-   "bloqueado": false,
-   "professional_history_id": null,
-   "ordem": 5,
-   "i18n": {
-    "en": {
-     "papel": "Open tool for the QA community",
-     "titulo": "CTFL Exam Simulator (ISTQB)",
-     "descricao_curta": "ISTQB CTFL 4.0 mock exam with a timer, questions by cognitive level, answer key and attempt history.",
-     "descricao_completa": "Web app to help candidates prepare for the ISTQB CTFL v4.0 certification, simulating the real exam with a timer, questions categorized by cognitive level and performance tracking for practical, focused training.\r\n\r\nHow AI was used: built with AI support, with my own review and tests."
-    },
-    "es": {
-     "papel": "Herramienta abierta para la comunidad QA",
-     "titulo": "Simulador CTFL (ISTQB)",
-     "descricao_curta": "Simulacro del examen ISTQB CTFL 4.0 con cronómetro, preguntas por nivel cognitivo, respuestas comentadas e historial de intentos.",
-     "descricao_completa": "Aplicación web para ayudar a preparar la certificación ISTQB CTFL v4.0, simulando el examen real con temporizador, preguntas categorizadas por nivel cognitivo y control de desempeño para entrenar de forma práctica y objetiva.\r\n\r\nCómo entró la IA: desarrollado con apoyo de IA, con mi revisión y mis pruebas."
+     "conquistas": [
+      "Squidev es marca registrada en Brasil (INPI)",
+      "Páginas prerenderizadas, con HTML listo para buscadores",
+      "Contactos y documentos cifrados en la base de datos"
+     ],
+     "descricao_curta": "Sitio de Squidev, mi software house en Campinas, Brasil: servicios con precio abierto, productos por suscripción y área para que el cliente siga su proyecto.",
+     "funcionalidades": [
+      "Servicios con precio, plazo y alcance abiertos",
+      "Página propia para cada producto",
+      "Área del cliente para seguir el proyecto",
+      "Vitrinas de proyectos para clientes",
+      "Panel para editar contenido, contactos y propuestas",
+      "Portugués, inglés y español",
+      "Narración, lengua de señas brasileña, contraste y tamaño del texto"
+     ],
+     "descricao_completa": "Squidev es la software house que fundé en Campinas, Brasil, en 2025. Crea sitios, sistemas a medida y productos por suscripción, como Condonotto y QA Toolbar Sandbox.\n\nEl sitio se rehízo desde cero para vender con claridad. Cada servicio tiene tres tamaños, con precio, plazo y lo que incluye cada uno, y explica cómo se calcula el valor. La visita empieza en la superficie del mar y baja hasta el fondo a medida que la página avanza, en torno al calamar que es el símbolo de la marca.\n\nDetrás del sitio está SquidevInk, panel propio con login en dos pasos, donde el equipo edita el contenido, recibe contactos y genera propuestas. El cliente sigue su proyecto con código y contraseña. El sitio está en portugués, inglés y español, con HTML listo para Google y recursos de accesibilidad como narración, lengua de señas brasileña, contraste y tamaño del texto.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },
@@ -1469,6 +1627,112 @@
       "Narración, lengua de señas y ajuste de texto"
      ],
      "descricao_completa": "Zunido sigue lo que es tendencia en Brasil y lo convierte en artículos con fuentes reales. Un pautero lee Google Trends y Google News, un redactor con IA escribe con la voz del blog, un editor con IA verifica cada dato en las fuentes y quita clichés, y un guardián con reglas fijas bloquea artículos cortos o sin fuentes.\n\nPublica tres artículos al día y un boletín cada dos días, todo programado en GitHub Actions. No hay base de datos: los artículos son archivos Markdown en Git y las portadas se generan por código en el build. El lector tiene tema claro y oscuro, ajuste del tamaño del texto, interfaz en portugués, inglés y español, lengua de señas brasileña y narración con control de velocidad."
+    }
+   }
+  },
+  {
+   "id": "079d3358-ecdb-43b4-a891-ce233198599b",
+   "slug": "simulador-ctfl",
+   "titulo": "Simulador CTFL (ISTQB)",
+   "papel": "Ferramenta aberta para a comunidade de QA",
+   "descricao_curta": "Simulado do exame ISTQB CTFL 4.0 com cronômetro, questões por nível cognitivo, gabarito comentado e histórico de tentativas.",
+   "descricao_completa": "Aplicação web criada para auxiliar na preparação para a certificação ISTQB CTFL v4.0, simulando o exame real com temporizador, questões categorizadas por nível cognitivo e controle de desempenho, ajudando candidatos a treinar de forma prática e objetiva.\r\n\r\nComo a IA entrou: desenvolvido com apoio de IA, com revisão e testes meus.",
+   "categoria": "qa",
+   "categorias": [
+    "qa",
+    "dev",
+    "vibe"
+   ],
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/capa.webp?v=mwf5q7on",
+   "galeria": [
+    {
+     "h": 789,
+     "w": 1261,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-01-inicio.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 789,
+     "w": 1261,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-02-questao.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 789,
+     "w": 1261,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-03-ultima-questao.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 789,
+     "w": 1261,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-04-resultado-gabarito.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 789,
+     "w": 1261,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/desktop-05-historico.webp",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 789,
+     "w": 364,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-01-inicio.webp",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 789,
+     "w": 364,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-02-questao.webp",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 789,
+     "w": 364,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-03-paginacao.webp",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 789,
+     "w": 364,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-04-resultado.webp",
+     "dispositivo": "mobile"
+    },
+    {
+     "h": 789,
+     "w": 364,
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/simulador-ctfl/mobile-05-historico.webp",
+     "dispositivo": "mobile"
+    }
+   ],
+   "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "funcionalidades": [],
+   "conquistas": [],
+   "link_projeto": "https://matteusbonotto.github.io/qa-simulador-ctfl/",
+   "link_github": "https://github.com/matteusbonotto/simulador-ctfl",
+   "documentos": [],
+   "data_projeto": null,
+   "destaque": true,
+   "bloqueado": false,
+   "professional_history_id": null,
+   "ordem": 5,
+   "i18n": {
+    "en": {
+     "papel": "Open tool for the QA community",
+     "titulo": "CTFL Exam Simulator (ISTQB)",
+     "descricao_curta": "ISTQB CTFL 4.0 mock exam with a timer, questions by cognitive level, answer key and attempt history.",
+     "descricao_completa": "Web app to help candidates prepare for the ISTQB CTFL v4.0 certification, simulating the real exam with a timer, questions categorized by cognitive level and performance tracking for practical, focused training.\r\n\r\nHow AI was used: built with AI support, with my own review and tests."
+    },
+    "es": {
+     "papel": "Herramienta abierta para la comunidad QA",
+     "titulo": "Simulador CTFL (ISTQB)",
+     "descricao_curta": "Simulacro del examen ISTQB CTFL 4.0 con cronómetro, preguntas por nivel cognitivo, respuestas comentadas e historial de intentos.",
+     "descricao_completa": "Aplicación web para ayudar a preparar la certificación ISTQB CTFL v4.0, simulando el examen real con temporizador, preguntas categorizadas por nivel cognitivo y control de desempeño para entrenar de forma práctica y objetiva.\r\n\r\nCómo entró la IA: desarrollado con apoyo de IA, con mi revisión y mis pruebas."
     }
    }
   },
