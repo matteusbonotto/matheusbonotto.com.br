@@ -1330,108 +1330,108 @@
    "titulo": "Squidev",
    "papel": "Fundador: marca, design, desenvolvimento e QA",
    "descricao_curta": "Site da Squidev, minha software house em Campinas: serviços com preço aberto, produtos por assinatura e área para o cliente acompanhar o projeto.",
-   "descricao_completa": "A Squidev é a software house que fundei em Campinas em 2025. Ela cria sites, sistemas sob medida e produtos por assinatura, como o Condonotto e a QA Toolbar Sandbox.\n\nO site foi refeito do zero para vender com clareza. Cada serviço tem três tamanhos, com preço, prazo e o que entra em cada um, e explica como a conta é feita. A visita começa na superfície do mar e desce até o fundo conforme a página rola, em torno da lula que é o símbolo da marca.\n\nPor trás do site está o SquidevInk, painel próprio com login em duas etapas, em que a equipe edita o conteúdo, recebe contatos e gera propostas. O cliente acompanha o projeto dele com código e senha. O site está em português, inglês e espanhol, com HTML pronto para o Google e recursos de acessibilidade como narração, Libras, contraste e tamanho do texto.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
+   "descricao_completa": "A Squidev é a software house que fundei em Campinas em 2025. Ela cria produtos próprios, como o Condonotto e o EvangeliGO, e projetos para clientes, como a ordem de serviço digital da ARC Projetos e Soluções, em que o técnico registra fotos, checklist e assinatura no celular e o relatório sai em PDF.\n\nO site foi refeito do zero para vender com clareza. Cada serviço tem três tamanhos, com preço, prazo e o que entra em cada um, e explica como a conta é feita. A visita começa na superfície do mar e desce até o fundo conforme a página rola, em torno da lula que é o símbolo da marca.\n\nPor trás do site está o SquidevInk, painel próprio com login em duas etapas, em que a equipe edita o conteúdo, recebe contatos e gera propostas. O cliente acompanha o projeto dele com código e senha. O site está em português, inglês e espanhol, com HTML pronto para o Google e recursos de acessibilidade como narração, Libras, contraste e tamanho do texto.\n\nComo a IA entrou: desenvolvido com o Claude Code como parceiro, com prompts estruturados, revisão do código e testes meus antes de publicar.",
    "categoria": "dev",
    "categorias": [
     "dev",
     "vibe"
    ],
-   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=my6eli74",
+   "imagem_url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/capa.webp?v=my6fun95",
    "galeria": [
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-01-inicio.webp?v=my6elcmr",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-01-inicio.webp?v=my6fuin6",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-02-problemas.webp?v=my6elcwq",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-02-problemas.webp?v=my6fuizn",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-03-trabalhos.webp?v=my6eld7u",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-03-trabalhos.webp?v=my6fuj8c",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-04-servicos.webp?v=my6eldjq",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-04-servicos.webp?v=my6fujhq",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-05-produtos.webp?v=my6eldsr",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-05-projeto-arc.webp?v=my6fujs7",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-06-produto-condonotto.webp?v=my6ele2y",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-06-produto-condonotto.webp?v=my6fuk0s",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-07-sobre.webp?v=my6elebk",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-07-sobre.webp?v=my6fuk8d",
      "dispositivo": "desktop"
     },
     {
      "h": 1000,
      "w": 1600,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-08-contato.webp?v=my6elejv",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/desktop-08-contato.webp?v=my6fukf2",
      "dispositivo": "desktop"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-01-inicio.webp?v=my6elev7",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-01-inicio.webp?v=my6fukmt",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-02-problemas.webp?v=my6elf3q",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-02-problemas.webp?v=my6ful67",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-03-trabalhos.webp?v=my6elfb5",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-03-trabalhos.webp?v=my6fulek",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-04-servicos.webp?v=my6elfnc",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-04-servicos.webp?v=my6fullq",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-05-produtos.webp?v=my6elfv6",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-05-projeto-arc.webp?v=my6fultd",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-06-produto-condonotto.webp?v=my6elg38",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-06-produto-condonotto.webp?v=my6fum0q",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-07-sobre.webp?v=my6elgcf",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-07-sobre.webp?v=my6fumbb",
      "dispositivo": "mobile"
     },
     {
      "h": 1688,
      "w": 780,
-     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-08-contato.webp?v=my6elgk2",
+     "url": "https://rncpbkzszbbqqipkqcgs.supabase.co/storage/v1/object/public/media/projetos/squidev/mobile-08-contato.webp?v=my6fumkb",
      "dispositivo": "mobile"
     }
    ],
@@ -1488,7 +1488,7 @@
       "Portuguese, English and Spanish",
       "Narration, Brazilian Sign Language, contrast and text size"
      ],
-     "descricao_completa": "Squidev is the software house I founded in Campinas, Brazil, in 2025. It builds websites, custom systems and subscription products such as Condonotto and QA Toolbar Sandbox.\n\nThe site was rebuilt from scratch to sell with clarity. Each service comes in three sizes, with price, timeline and what is included, and explains how the price is worked out. The visit starts at the surface of the sea and goes deeper as the page scrolls, around the squid that is the brand symbol.\n\nBehind the site is SquidevInk, our own admin panel with two-step login, where the team edits content, receives leads and generates proposals. Clients follow their own project with a code and password. The site is in Portuguese, English and Spanish, with HTML ready for Google and accessibility features such as narration, Brazilian Sign Language, contrast and text size.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
+     "descricao_completa": "Squidev is the software house I founded in Campinas, Brazil, in 2025. It builds its own products, such as Condonotto and EvangeliGO, and client projects, such as the digital work order for ARC Projetos e Soluções, where technicians record photos, checklist and signature on the phone and the report comes out as a PDF.\n\nThe site was rebuilt from scratch to sell with clarity. Each service comes in three sizes, with price, timeline and what is included, and explains how the price is worked out. The visit starts at the surface of the sea and goes deeper as the page scrolls, around the squid that is the brand symbol.\n\nBehind the site is SquidevInk, our own admin panel with two-step login, where the team edits content, receives leads and generates proposals. Clients follow their own project with a code and password. The site is in Portuguese, English and Spanish, with HTML ready for Google and accessibility features such as narration, Brazilian Sign Language, contrast and text size.\n\nHow AI was used: built with Claude Code as a partner, using structured prompts, with my own code review and tests before release."
     },
     "es": {
      "papel": "Fundador: marca, diseño, desarrollo y QA",
@@ -1508,7 +1508,7 @@
       "Portugués, inglés y español",
       "Narración, lengua de señas brasileña, contraste y tamaño del texto"
      ],
-     "descricao_completa": "Squidev es la software house que fundé en Campinas, Brasil, en 2025. Crea sitios, sistemas a medida y productos por suscripción, como Condonotto y QA Toolbar Sandbox.\n\nEl sitio se rehízo desde cero para vender con claridad. Cada servicio tiene tres tamaños, con precio, plazo y lo que incluye cada uno, y explica cómo se calcula el valor. La visita empieza en la superficie del mar y baja hasta el fondo a medida que la página avanza, en torno al calamar que es el símbolo de la marca.\n\nDetrás del sitio está SquidevInk, panel propio con login en dos pasos, donde el equipo edita el contenido, recibe contactos y genera propuestas. El cliente sigue su proyecto con código y contraseña. El sitio está en portugués, inglés y español, con HTML listo para Google y recursos de accesibilidad como narración, lengua de señas brasileña, contraste y tamaño del texto.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
+     "descricao_completa": "Squidev es la software house que fundé en Campinas, Brasil, en 2025. Crea productos propios, como Condonotto y EvangeliGO, y proyectos para clientes, como la orden de servicio digital de ARC Projetos e Soluções, en la que el técnico registra fotos, checklist y firma en el celular y el informe sale en PDF.\n\nEl sitio se rehízo desde cero para vender con claridad. Cada servicio tiene tres tamaños, con precio, plazo y lo que incluye cada uno, y explica cómo se calcula el valor. La visita empieza en la superficie del mar y baja hasta el fondo a medida que la página avanza, en torno al calamar que es el símbolo de la marca.\n\nDetrás del sitio está SquidevInk, panel propio con login en dos pasos, donde el equipo edita el contenido, recibe contactos y genera propuestas. El cliente sigue su proyecto con código y contraseña. El sitio está en portugués, inglés y español, con HTML listo para Google y recursos de accesibilidad como narración, lengua de señas brasileña, contraste y tamaño del texto.\n\nCómo entró la IA: desarrollado con Claude Code como compañero, con prompts estructurados, revisión del código y pruebas mías antes de publicar."
     }
    }
   },

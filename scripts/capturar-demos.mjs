@@ -58,14 +58,14 @@ const SITES = {
   },
   squidev: {
     esconder: '',
-    grupos: { site: { '01-inicio': '/', '02-problemas': '/>Reconhece algum destes?', '03-trabalhos': '/#trabalhos', '04-servicos': '/servicos>Do essencial ao completo', '05-produtos': '/produtos', '06-produto-condonotto': '/produtos/condonotto', '07-sobre': '/sobre', '08-contato': '/contato' } },
+    grupos: { site: { '01-inicio': '/', '02-problemas': '/>Reconhece algum destes?', '03-trabalhos': '/#trabalhos', '04-servicos': '/servicos>Do essencial ao completo', '05-projeto-arc': '/>/midia/arc/logo', '06-produto-condonotto': '/produtos/condonotto', '07-sobre': '/sobre', '08-contato': '/contato' } },
     entrar: async () => {},
-    ir: async (p, rota) => { // "/pagina>Título" rola até a seção
+    ir: async (p, rota) => { // "/pagina>Título" (ou trecho do endereço de uma imagem) rola até a seção
       const [url, titulo] = rota.split('>');
       await p.goto(`https://squidev.com.br${url}`);
       if (!titulo) return;
       await p.waitForTimeout(1500);
-      await p.getByRole('heading', { name: titulo }).first().evaluate(el => scrollTo({ top: el.getBoundingClientRect().top + scrollY - 160, behavior: 'instant' }));
+      await p.getByRole('heading', { name: titulo }).or(p.locator(`img[src*="${titulo}"]`)).first().evaluate(el => scrollTo({ top: el.getBoundingClientRect().top + scrollY - 160, behavior: 'instant' }));
     },
   },
 };
